@@ -213,7 +213,7 @@ struct BenjolinVoltsExpander : BenjolinModule {
     }
 
     void setDisplayValue(float v) override {
-      setValue(v ? math::log2(v)+1 : 0.f);
+      setValue(v>0.f ? std::log2(v)+1 : 0.f);
     }
   };
 
