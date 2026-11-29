@@ -1,4 +1,4 @@
-Shaped VCA is a stereo polyphonic voltage controlled amplifier with a variable response curve, and optional hard/soft clipping, ring modulation, amplitude modulation, and oversampling.
+Shaped VCA is a stereo polyphonic voltage controlled amplifier with a variable response curve, and optional clickless operation, hard/soft clipping, ring modulation, amplitude modulation, and oversampling.
 
 The Shaped VCA can function as a typical voltage controlled amplifier or attenuator, or ring modulator, or amplitude modulator, or constant voltage source, or waveshaper, depending on which inputs are patched and how parameters are configured.
 
@@ -93,10 +93,10 @@ Note that the Intermediate and Original options have no effect if using 0-5V uni
 
 The Right input is normaled to the Left input. The Left input is normaled to 10V so that Shaped VCA without any patched inputs can function as a constant CV source with the Level knob setting the value. The 10V normaled input is also convenient for using Shaped VCA as a waveshaper for the Level input.
 
-### S&H (0 crossing sample & hold) button adjacent to input ports
+### S&H (0 crossing sample & hold) button adjacent to input ports for clickless operation
 If enabled (yellow) then the VCA gain is only updated when the left and right input signals cross 0V. This is applied independently for each polyphonic channel of both the left and right inputs. The purpose is to avoid clicks when using level envelopes with extremely steep attack and/or decay.
 
-This option should only be used with bipolar inputs.
+This option should only be used with bipolar left and right inputs. It is intended for envelopes that are longer than the audio input wavelengths. It certainly is not intended for audio rate amplitude or ring modulation. But feel free to experiment.
 
 ### Left and Right outputs
 
