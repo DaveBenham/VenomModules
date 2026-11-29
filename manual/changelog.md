@@ -33,6 +33,7 @@
 - XM-OP: Fixed envelope release profile when attack aborted prior to reaching sustain level
 - Benjolin Volts Expander: Fixed issue #43 - negative bit value keyin freezes VCV, and keyin rounding to power of 2 when quantize off
 - Logic: Fixed issue #44 - poly Merge feature was unreliable
+- Poly Mute: Wasn't restoring channel count
 
 ## 2.17.6 (2026-09-18)
 ### New Modules

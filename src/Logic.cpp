@@ -224,7 +224,7 @@ struct Logic : VenomModule {
             for (int p=0, pi=0; p<polyCount[c]; p+=4, pi++) {
               switch(op) {
                 case OP_AND:
-                  outState[c][pi] = simd::ifelse(outSum[c][pi]==std::max(outCnt[c],1.f), 1.f, 0.f);
+                  outState[c][pi] = simd::ifelse(outSum[c][pi]==outCnt[c], 1.f, 0.f);
                   break;
                 case OP_OR:
                   outState[c][pi] = simd::ifelse(outSum[c][pi]>0.f, 1.f, 0.f);
@@ -236,7 +236,7 @@ struct Logic : VenomModule {
                   outState[c][pi] = simd::ifelse((static_cast<int32_4>(outSum[c][pi])&1)==1, 1.f, 0.f);
                   break;
                 case OP_NAND:
-                  outState[c][pi] = simd::ifelse(outSum[c][pi]!=std::max(outCnt[c],1.f), 1.f, 0.f);
+                  outState[c][pi] = simd::ifelse(outSum[c][pi]!=outCnt[c], 1.f, 0.f);
                   break;
                 case OP_NOR:
                   outState[c][pi] = simd::ifelse(outSum[c][pi]==0.f, 1.f, 0.f);

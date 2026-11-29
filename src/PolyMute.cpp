@@ -144,6 +144,8 @@ struct PolyMute : VenomModule {
     VenomModule::dataFromJson(rootJ);
     json_t *arrayVal, *val;
     size_t i;
+    if ((val = json_object_get(rootJ, "channelsParam")))
+      channelsParam = json_integer_value(val);
     if ((arrayVal = json_object_get(rootJ, "state"))){
       json_array_foreach(arrayVal, i, val) {
         state[i] = json_boolean_value(val);
