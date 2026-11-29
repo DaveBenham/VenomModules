@@ -104,8 +104,10 @@ struct Bypass : VenomModule {
       outputs[BYPASS_OUTPUT+i].channels = inputs[BYPASS_INPUT+i].channels;
       outputs[BYPASS_OUTPUT+i].writeVoltages(inputs[BYPASS_INPUT+i].getVoltages());
     }
-    if (event || buttonEvent)
+    if (event || buttonEvent) {
+      working = true;
       taskWorker.work([=](){ venomProcessBypass(); });
+    }
   }
   
   struct BypassGroup {
