@@ -96,7 +96,7 @@ The Right input is normaled to the Left input. The Left input is normaled to 10V
 ### S&H (0 crossing sample & hold) button adjacent to input ports for clickless operation
 If enabled (yellow) then the VCA gain is only updated when the left and right input signals cross 0V. This is applied independently for each polyphonic channel of both the left and right inputs. The purpose is to avoid clicks when using level envelopes with extremely steep attack and/or decay.
 
-This option should only be used with bipolar left and right inputs. It is intended for envelopes that are longer than the audio input wavelengths. It certainly is not intended for audio rate amplitude or ring modulation. But feel free to experiment.
+This option should only be used with bipolar left and/or right inputs. It is intended for envelopes that are longer than the audio input wavelengths. It certainly is not intended for audio rate amplitude or ring modulation. But feel free to experiment.
 
 ### Left and Right outputs
 
