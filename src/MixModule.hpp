@@ -204,7 +204,7 @@ struct MixBaseModule : MixModule {
     unsigned int maxExpandersCnt=16;
     // Load expanders
     for (MixModule* mod = rightExpander; mod && expandersCnt<maxExpandersCnt; mod = mod->rightExpander) {
-      if (mod->mixType == MIXMUTE_TYPE && !mutePresent && (!soloPresent || mod->leftExpander->mixType == MIXSOLO_TYPE)) {
+      if (mod->mixType == MIXMUTE_TYPE && !mutePresent && (!soloPresent || (mod->leftExpander && mod->leftExpander->mixType == MIXSOLO_TYPE))) {
         mutePresent = true;
         if (soloPresent) {
           if (!mod->isBypassed()) muteSoloExpander = mod;
@@ -212,7 +212,7 @@ struct MixBaseModule : MixModule {
         else
           expanders[expandersCnt++] = mod;
       }
-      else if ((mod->mixType == MIXFADE_TYPE || mod->mixType == MIXFADE2_TYPE) && !fadePresent && (mod->leftExpander->mixType == MIXMUTE_TYPE || mod->leftExpander->mixType == MIXSOLO_TYPE)) {
+      else if ((mod->mixType == MIXFADE_TYPE || mod->mixType == MIXFADE2_TYPE) && !fadePresent && mod->leftExpander && (mod->leftExpander->mixType == MIXMUTE_TYPE || mod->leftExpander->mixType == MIXSOLO_TYPE)) {
         fadePresent = true;
         if (!mod->isBypassed()) fadeExpander = mod;
       }  
@@ -230,7 +230,7 @@ struct MixBaseModule : MixModule {
         if (!mod->isBypassed()) expanders[expandersCnt++]=mod;
         else maxExpandersCnt--;
       }
-      else if (mod->mixType == MIXSOLO_TYPE && !soloPresent && (!mutePresent || mod->leftExpander->mixType == MIXMUTE_TYPE)) {
+      else if (mod->mixType == MIXSOLO_TYPE && !soloPresent && (!mutePresent || (mod->leftExpander && mod->leftExpander->mixType == MIXMUTE_TYPE))) {
         soloPresent = true;
         if (mutePresent) {
           if (!mod->isBypassed()) muteSoloExpander = mod;
