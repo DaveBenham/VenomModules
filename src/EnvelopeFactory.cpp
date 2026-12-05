@@ -175,7 +175,7 @@ struct EnvelopeFactory : VenomModule {
   
   float target(int stage, int c) {
     if (stage == -1)
-      return 0.f;
+      return stages[stage+1].action==4 ? 1.f : 0.f;
     if (stages[stage].action==1 || stages[stage].action==2)
       return clamp((aParam(stage)+3.f)*0.25f + aCV(stage, c));
     if (stages[stage].up)
@@ -293,22 +293,15 @@ struct EnvelopeFactory : VenomModule {
           case 3: // rise
           case 4: // fall
             {
-              float trgt = action==3 ? 1.f :
-                           action==4 ? 0.f :
-                           stages[stage[c]].up ? 1.f :
-                           stages[stage[c]].down ? 0.f :
-                           clamp((aParam(stage[c]+1)+3.f)*0.25f + aCV(stage[c]+1, c));
+              float trgt = target(stage[c], c);
               float shape = clamp((bParam(stage[c]) * 0.5f + 0.5) + bCV(stage[c], c)*2, -1.f, 1.f) * 0.95f;
               if (phase[c] == 0.) {
                 multiplier[c] = 1.f;
                 float crnt = action==4 && stage[c]==0 ? 1.f : env[c];
-                if (stage[c]>0) {
-                  int prv = stage[c]-1;
-                  start[c] = (stages[prv].action==1 || stages[prv].action==2) ? clamp((aParam(prv)+3.f)*0.25f + aCV(prv, c)) :
-                             stages[prv].up ? 1.f : 0.f;
-                }
-                else
-                  start[c] = action==4 && stage[c]==0 ? 1.f : 0.f;
+                int prv = stage[c]-1;
+                do {
+                  start[c] = target(prv--, c);
+                } while (start[c]==trgt && prv>=-1);
                 if (stage[c]>0 || !from0) {
                   if (start[c] < trgt) {
                     if (crnt < start[c]) {
