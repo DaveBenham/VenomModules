@@ -21,7 +21,7 @@ Envelopes start and end at 0%, with a typical range between 0 and 100%. If an en
 
 In addition to the standard envelope, Envelope Factory also produces an inverted form that typically starts at 100%, drops to 0%, then returns to 100%.
 
-An amplitude control determines the voltage range between 0 and 100%, typically 10V. An offset control can shift the envelope higher or lower while preserving the overall shape, typically to make looping envelopes bipolar.
+An amplitude control determines the voltage range, typically between 0 and 10V. An offset control can shift the envelope higher or lower while preserving the overall shape, typically to make looping envelopes bipolar.
 
 Without any CV modulation, stages can be as short as 1 msec, or as long as 2.78 hours. With CV modulation the stage lengths can be shortened or lengthened even more. Hold stages can actually be set to be nearly instantaneous (actually 1 sample), serving only to specify the target voltage of the previous Move stage.
 
@@ -82,7 +82,7 @@ There is a Randomize configuration menu option that lets you specify which types
 - Stage triggers (All actions)
 
 #### Automatic termination of envelopes
-All active envelopes will instantly be terminated and the envelope generator will return to an idle state if any of the following occur:
+All active envelopes instantly terminate and the envelope generator returns to an idle state if any of the following occur:
 - Any stage is reconfigured to perform a different Action
 - The number of stages is changed
 - The Envelope Factory is bypassed
@@ -116,11 +116,11 @@ Controls how the manual Gate button behaves
 - **Toggle** ***(Yellow)***: Each press of the Gate button changes the state of the button
 
 #### Retrig From 0 small button
-Controls whether a retriggered envelope starts from 0
-- **Off** ***(Off, default)***: A retriggered envelope starts from the current voltage rather than 0
-- **On** ***(Yellow)***: Retriggered envelopes always start from 0
+Controls whether a retriggered envelope starts from 0 when the first stage is a Move or Rise action.
+- **Off** ***(Off, default)***: The retriggered envelope starts from the current voltage rather than 0
+- **On** ***(Yellow)***: The retriggered envelope always starts from 0
 
-Note that Retrig From 0 does not work if the first stage is a Fall action that starts from 100%.
+If the first action is Hold, Sustain, or Fall then a retrigger is never forced to start from 0.
 
 #### Retrig Mode small button
 Controls how Retrigger CV input is interpreted
@@ -137,7 +137,7 @@ An envelope is triggered when the Gate input rises above 2V. The gate returns to
 The button works by adding 10V to the CV input when the button is high.
 
 #### RETRIGGER button and CV input
-This is used to enable retriggering of an envelope while the main Gate input remains high. The label is a bit misleading in that this does not retrigger an envelope directly, but rather momentarily mutes the main Gate input for one sample. So the Retrigger can only have effect when the main Gate is high.
+This is used to retrigger an envelope while the main Gate input remains high. The label is a bit misleading in that this does not retrigger an envelope directly, but rather momentarily mutes the main Gate input for one sample. So the Retrigger can only have effect when the main Gate is high.
 
 The button always retriggers the instant it is pressed.
 
@@ -209,7 +209,7 @@ Controls what action the stage performs. The configuration and labeling of the o
 - **Rise** - Same as Move, except the envelope always rises to a target of 100%, and the upper LED will glow yellow.
 - **Fall** - Same as Move, except the envelope always falls to a target of 0%, and the lower LED will glow yellow.
 
-All forms of Move normally start at the current level when the stage is initiated and then progress to the target value. However, if the first stage action is Fall then the envelope starts at 100% and falls to 0. This special case enables definition of a simple Decay envelope using a single stage. Note that Retrig From 0 does not work if the first stage action is Fall.
+All forms of Move normally start at the current level when the stage is initiated and then progress to the target value. However, if the first stage action is Fall then the envelope starts at 100% and falls to 0. This special case enables definition of a simple Decay envelope using a single stage.
 
 #### MODE square button
 Controls whether the stage length is impacted by the main Gate, and whether the envelope can be retriggered during the stage.
@@ -237,7 +237,7 @@ Specifies the time it takes to complete the Move action. Each positive volt of a
 
 Note that the time is for a normal full Move stage. Retriggered envelopes starting with Move can result in a shortened Move, and ungated Move after a Gate release can result in shortened or extended Moves. In such circumstances, the time will be lengthened or shortened proportionally depending on the actual Level at the time the Move starts.
 
-If the starting voltage is already beyond the target voltage, then the envelope instantly jumps to the target voltage and advances to the next stage.
+If the starting voltage is already beyond the target voltage, then the envelope instantly jumps to the target voltage before advancing to the next stage.
 
 #### Shape knob, CV input and attenuverter
 The knob specifies the shape of the stage, with the noon value of 0 representing linear. Counter-clockwise rotation specifies concave up curvature, with -1 being the most curvature. Clockwise rotation specifies concave down curvature, with 1 being the most curvature.
@@ -252,13 +252,11 @@ If the envelope is looped and used as an audio source, then modulation of the Mo
 ![Hold stage image](images/EnvelopeFactory_Hold.png)
 
 #### Level knob, CV input and attenuverter
-Specifies the Level of the Hold action, with 0% representing 0V, and 100% representing 10V.
+Specifies the Level of the Hold action, from 0 to 100%.
 
-The attenuverted CV is summed directly with the knob value, and the result is clamped to a value between 0 and 10 volts inclusive.
+The CV is scaled at 10% per volt, and the attenuverted value is summed with the knob value. The result is clamped to a value between 0 and 100% inclusive.
 
-Typically a Hold stage is preceded by a Move stage, in which case the envelope will already be at the Hold Level at the start of the stage. If not preceded by a Move, then the envelope instantly jumps to the Hold Level at the start of the stage.
-
-If the first envelope stage is a Hold at Level 0, and the envelope is retriggered, and Retrig From 0 is off, then Hold preserves the voltage at the time of retrigger instead of jumping to 0.
+The envelope instantly jumps to the hold level at the start of the Hold stage, with one exception. If the first envelope stage is a Hold at Level 0, and the envelope is retriggered, and Retrig From 0 is off, then Hold preserves the level at the time of retrigger instead of jumping to 0.
 
 #### Time knob, CV input and attenuverter
 Specifies how long the Hold level is held constant before progressing to the next stage.
@@ -273,13 +271,11 @@ Note that a length of 0 is not truly zero - instead the stage will last exactly 
 ![Sustain stage image](images/EnvelopeFactory_Sust.png)
 
 #### Level knob, CV input and attenuverter
-Specifies the Level of the Sustain action, with 0% representing 0V, and 100% representing 10V.
+Specifies the Level of the Sustain action, from 0 to 100%.
 
-The attenuverted CV is summed directly with the knob value, and the result is clamped to a value between 0 and 10 volts inclusive.
+The CV is scaled at 10% per volt, and the attenuverted value is summed with the knob value. The result is clamped to a value between 0 and 100% inclusive.
 
-Typically a Sustain stage is preceded by a Move stage, in which case the envelope will already be at the Sustain Level at the start of the stage. If not preceded by a Move, then the envelope instantly jumps to the Sustain Level at the start of the stage.
-
-If the first envelope stage is a Sustain at Level 0, and the envelope is retriggered, and Retrig From 0 is off, then Sustain preserves the voltage at the time of retrigger instead of jumping to 0.
+The envelope instantly jumps to the Sustain level at the start of the Sustain stage, with one exception. If the first envelope stage is a Sustain at Level 0, and the envelope is retriggered, and Retrig From 0 is off, then Sustain preserves the level at the time of retrigger instead of jumping to 0.
 
 #### Drift knob, CV and attenuverter
 Typically this knob is kept at zero (fully counter-clockwise) to preserve normal Sustain behavior.
