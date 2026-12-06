@@ -120,6 +120,8 @@ Controls whether a retriggered envelope starts from 0
 - **Off** ***(Off, default)***: A retriggered envelope starts from the current voltage rather than 0
 - **On** ***(Yellow)***: Retriggered envelopes always start from 0
 
+Note that Retrig From 0 does not work if the first stage is a Fall action that starts from 100%.
+
 #### Retrig Mode small button
 Controls how Retrigger CV input is interpreted
 - **Schmitt trigger** ***(Off, default)***: Retriggers on the leading edge of a high gate. The input goes high when rising above 2V, and low when falling below 0.2V.
@@ -207,7 +209,7 @@ Controls what action the stage performs. The configuration and labeling of the o
 - **Rise** - Same as Move, except the envelope always rises to a target of 100%, and the upper LED will glow yellow.
 - **Fall** - Same as Move, except the envelope always falls to a target of 0%, and the lower LED will glow yellow.
 
-All forms of Move normally start at the current level when the stage is initiated and then progress to the target value. However, if the first stage action is Fall then the envelope starts at 100% and falls to 0. This special case enables definition of a simple Decay envelope using a single stage.
+All forms of Move normally start at the current level when the stage is initiated and then progress to the target value. However, if the first stage action is Fall then the envelope starts at 100% and falls to 0. This special case enables definition of a simple Decay envelope using a single stage. Note that Retrig From 0 does not work if the first stage action is Fall.
 
 #### MODE square button
 Controls whether the stage length is impacted by the main Gate, and whether the envelope can be retriggered during the stage.
