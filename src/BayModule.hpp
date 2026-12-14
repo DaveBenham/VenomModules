@@ -25,6 +25,8 @@ struct BayModule : VenomModule {
   };
   
   static std::map<int64_t, BayInput*> sources;
+  static std::atomic<bool> sharedHold;
+  static std::atomic<int64_t> loadFrame;
   std::string modName;
   std::string defaultPortName[8]{"Port 1","Port 2","Port 3","Port 4","Port 5","Port 6","Port 7","Port 8"};
   std::string defaultNormalName[8]{"Port 1 normal","Port 2 normal","Port 3 normal","Port 4 normal","Port 5 normal","Port 6 normal","Port 7 normal","Port 8 normal"};
@@ -50,6 +52,9 @@ struct BayInput : BayModule {
 
   void process(const ProcessArgs& args) override {
     VenomModule::process(args);
+    int64_t start = BayModule::loadFrame.load(std::memory_order_relaxed);
+    if (start < 0 || start > args.frame)
+      return;
     if (oldId != -1){
       if (loadComplete)
         oldId = -1;
@@ -94,7 +99,8 @@ struct BayOutputModule : BayModule {
   
   void process(const ProcessArgs& args) override {
     VenomModule::process(args);
-    if (!srcMod && srcId >= 0) { // (Re)establish link when loading
+    int64_t start = BayModule::loadFrame.load(std::memory_order_relaxed);
+    if (!srcMod && srcId >= 0 && args.frame >= start && start >= 0) { // (Re)establish link when loading
       if (sources.count(srcId) && sources[srcId]->oldId==srcId) { // Normal load
         srcMod = sources[srcId];
       }
@@ -190,6 +196,17 @@ struct BayOutputModule : BayModule {
       },
       [=](bool val){
         zeroChannel = val;
+      }
+    ));
+    menu->addChild(createCheckMenuItem(
+      "Pause new Bay modules",
+      "",
+      []() {
+        return BayModule::loadFrame.load(std::memory_order_relaxed) < 0;
+      },
+      []() {
+        int64_t current = BayModule::loadFrame.load(std::memory_order_relaxed);
+        BayModule::loadFrame.store(current>=0 ? -1 : APP->engine->getFrame() + APP->engine->getSampleRate() * 0.005, std::memory_order_relaxed);
       }
     ));
   }

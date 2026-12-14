@@ -81,12 +81,24 @@ struct BayInputWidget : VenomWidget {
         menu->addChild(editField);
       }
     ));
+    menu->addChild(createCheckMenuItem(
+      "Pause new Bay modules",
+      "",
+      []() {
+        return BayModule::loadFrame.load(std::memory_order_relaxed) < 0;
+      },
+      []() {
+        int64_t current = BayModule::loadFrame.load(std::memory_order_relaxed);
+        BayModule::loadFrame.store(current>=0 ? -1 : APP->engine->getFrame() + APP->engine->getSampleRate() * 0.005, std::memory_order_relaxed);
+      }
+    ));
     VenomWidget::appendContextMenu(menu);
   }
 
 };
 
 std::map<int64_t, BayInput*> BayModule::sources{};
+std::atomic<int64_t> BayModule::loadFrame{0};
 
 }
 

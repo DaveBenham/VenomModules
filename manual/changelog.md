@@ -3,6 +3,12 @@
 ## 2.18.0 (????-??-??)
 ### Enhancements
 - Incorporate Venom documentation into the VCV Library
+- Bay Modules
+  - Add global "Pause new Bay Modules" context menu option to support preservation of Bay Module mappings when importing or pasting large selection sets.
+  - Usage (Repeat for each paste or import - do not combine multiple pastes/imports):
+    1. Enable "Pause new Bay Modules" from any Bay Module context menu
+    2. Paste or import your selection set containiing mapped Bay Modules - New Bay Modules start out unmapped and non-functional
+    3. Disable "Pause new Bay Modules" from any Bay Module context menu - New Bay Module mappings are re-established and they become functional
 - Shaped VCA:
   - Add 0 crossing sample & hold mode for clickless operation with sharp attacks and/or cutoffs
 - XM-OP: 
