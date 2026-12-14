@@ -63,13 +63,23 @@ Map the output to the corresponding "Source n" in your operational patch.
 
 Leave all patch bay output ports with their factory default names so they inherit the name from the source.
 
-### Selection dulicate/paste/import behavior
+### Selection duplicate/paste/import behavior
 
 Custom module and port names are always preserved when duplicating, pasting or importing a selection set.
 
 If duplicating, pasting, or importing a linked pair of modules, then the output modules are linked to the copied sources.
 
 If duplicating, pasting, or importing linked output modules without the sources, then an attempt is made to link the outputs to the original uncopied sources.
+
+A special procedure may be required to properly preserve links when pasting or importing a large selection set with linked Bay modules. The link process is dependent on all modules being created before any of the links are established. Large sets may cause the linking process to span multiple sample frames, which can break the linkage. There is a global "Pause new Bay Modules" context menu option that can be used to guarantee the linking will be successful.
+
+1. Activate "Pause new Bay Modules" from any Bay module context menu
+2. Paste or import a selection set containing linked Bay modules
+3. De-activate "Pause new Bay Modules" from any Bay module context menu
+
+It doesn't matter which Bay module is used to enable or disable the pause - all point to the same parameter.
+
+Be sure to de-activate the pause immediately after importing or pasting a single selection set. Pasting or importing multiple selection sets before de-activating the pause can cause the linking to fail.
 
 ### Bypass Behavior
 
