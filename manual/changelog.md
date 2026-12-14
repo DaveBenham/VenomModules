@@ -1,4 +1,4 @@
-# [Venom plugin](plugin.md) Changelog
+# [Venom plugin](plugin) Changelog
 
 ## 2.18.0 (????-??-??)
 ### Enhancements
