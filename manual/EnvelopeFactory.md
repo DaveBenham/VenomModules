@@ -23,13 +23,13 @@ In addition to the standard envelope, Envelope Factory also produces an inverted
 
 An amplitude control determines the voltage range, typically between 0 and 10V. An offset control can shift the envelope higher or lower while preserving the overall shape, typically to make looping envelopes bipolar.
 
-Without any CV modulation, stages can be as short as 1 msec, or as long as 2.78 hours. With CV modulation the stage lengths can be shortened or lengthened even more. Hold stages can actually be set to be nearly instantaneous (actually 1 sample), serving only to specify the target voltage of the previous Move stage.
+Without any CV modulation, stages can be as short as 1 msec, or as long as 2.78 hours. With CV modulation the stage lengths can be shortened or lengthened even more. Hold stages can be set to be nearly instantaneous (actually 1 sample), serving only to specify the target voltage of the previous Move stage.
 
 Each stage has its own gate output that is high for as long as the stage is active. In addition, each stage can be selected to generate a trigger on a communal Stage Triggers output. There is also an Idle gate that is high whenever there is no active envelope. Additionally an end of cycle trigger can be generated at the Stage Triggers output.
 
 #### Optional VCA
 
-The Amplitude and Offset controls/inputs and Inverted output can be replaced by a VCA level control, audio input, Velocity input with velocity response control, and VCA output. When configured as a VCA, there is also an option to sync the envelope with the VCA input. In this case the triggers are delayed until the VCA input crosses 0. This is useful for preventing unwanted clicks when the envelope attack is extremely short.
+Envelope Factory includes an optional VCA. When enabled the Amplitude and Offset controls/inputs and Inverted output are dropped and replaced by a VCA level control, audio input, Velocity input with velocity response control, and VCA output. When configured as a VCA, there is also an option to sync the envelope with the VCA input. In this case the triggers are delayed until the VCA input crosses 0. This is useful for preventing unwanted clicks when the envelope attack is extremely short.
 
 #### Looping envelopes
 Envelope Factory can function as an LFO by using the Idle gate output to trigger the envelope. When the envelope completes the Idle gate will go high which will retrigger the envelope.
@@ -57,13 +57,15 @@ If the Drift is non-zero then the default configuration acts like an Attack Deca
 #### Factory Presets
 There are a number of factory presets that implement some common envelope types. There are two versions of each factory preset: Editable presets provide the stated functionality, but can be easily modified into something else entirely. Locked presets lock various parameter values so that the envelope cannot be transformed into a different type without first unlocking the parameters. The locked versions also rename all the stage knobs and ports to make it obvious what each stage does. Locked presets are a great way to gain familiarity with how the stage configuration works.
 
-- Attack Decay Break Decay2 Release
+- Attack Decay Break Decay2 Release - Uses Sustain Drift to implement a linear Decay2
+- Attack Decay Break Decay2(shaped) Release - Alternate form of ADBDR that allows for a shaped Decay2, but requires an extra stage
 - Attack Decay Sustain Release
 - Attack Decay
 - Attack Hold Decay Sustain Release
 - Attack Sustain Release
 - Decay
 - Delay Attack Decay Sustain Release
+- Delay Attack Hold Decay Sustain Release
 - Timed step sequencer - 8 stages by default: A normal sequencer except each stage is timed rather than advanced by a clock
 - Triggered step sequencer - 8 stages by default: The Gate button and input function as a Run control, and the Retrig button and input act as the sequencer clock
 

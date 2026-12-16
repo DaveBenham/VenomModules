@@ -3,19 +3,22 @@
 ## 2.18.0 (????-??-??)
 ### Enhancements
 - Incorporate Venom documentation into the VCV Library
-- Bay Modules
-  - Add global "Pause new Bay Modules" context menu option to support preservation of Bay Module mappings when importing or pasting large selection sets.
 - Shaped VCA:
   - Add 0 crossing sample & hold mode for clickless operation with sharp attacks and/or cutoffs
+- Envelope Factory
+  - Allow Fall or Rise to start from the current level after a gated Move
+  - Added additional factory presets, including an alternate implementation of ADBDR that allows Decay2 to be shaped
+- Add new Phase Threshold Soft Sync mode (generates subharmonics if follower is lower than leader)
+  - VCO Lab
+  - VCO Unit
 - XM-OP: 
   - New option to double XMOD and Feedback CV so 10 volts peak to peak can cover entire depth and feedback knob range
   - Clarified RM and AM behavior in documentation
 - Allow 0 recursive passes (same as module bypass)
   - Recurse
   - Recurse Stereo
-- Add new Phase Threshold Soft Sync mode (generates subharmonics if follower is lower than leader)
-  - VCO Lab
-  - VCO Unit
+- Bay Modules
+  - Add global "Pause new Bay Modules" context menu option to support preservation of Bay Module mappings when importing or pasting large selection sets.
 - Improve AC coupling CPU usage when oversampled and/or improve AC coupling behavior
   - DASE
   - Logic
