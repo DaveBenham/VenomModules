@@ -120,7 +120,7 @@ The knob establishes the base level of the internal VCA output. It ranges from 0
 
 By default the Level VCA responds linearly. An exponential response is available via the context menu "Exponential level response" option.
 
-See [Level and Depth Modulation](#level-and-depth-modulation) for information on the associated Env button, CV input, and attenuverter.
+See [Level and Depth Modulation](#Level-and-Depth-modulation) for information on the associated Env button, CV input, and attenuverter.
 
 ### DEPTH (XMOD modulation depth) knob and CV input
 The knob and CV establish the depth of the XMod modulation. It ranges from -100% to 100%. The knob and CV value are summed. The type of modulation is controlled by the square **XMOD** button at the top.
@@ -129,7 +129,7 @@ The FM and PM depth scaling is fairly tame. A "High XM depth for FM & PM" contex
 
 RM and AM modulation is always computed at full value, and the depth controls a crossfade between the unmodulated and the modulated values. Negative depth inverts the modulator before applying RM or AM.
 
-See [Level and Depth Modulation](#level-and-depth-modulation) for information on the associated Env button, CV input, and attenuverter.
+See [Level and Depth Modulation](#Level-and-Depth-modulation) for information on the associated Env button, CV input, and attenuverter.
 
 ### FDBK (feedback modulation depth) knob and CV input
 The knob establishes the depth of the feedback modulation. It ranges from -100% to 100%. The type of modulation is controlled by the square **FDBK** button at the top.
@@ -138,7 +138,7 @@ By default the feedback source is the raw internal waveform, before any Level is
 
 RM and AM modulation is always computed at full value, and the feedback amount controls a crossfade between the unmodulated and the modulated values. Negative amounts invert the modulator before applying RM or AM.
 
-See [Level and Depth Modulation](#level-and-depth-modulation) for information on the associated Env button, CV input, and attenuverter.
+See [Level and Depth Modulation](#Level-and-Depth-modulation) for information on the associated Env button, CV input, and attenuverter.
 
 ### Level and Depth modulation
 
@@ -170,7 +170,7 @@ Modulation can introduce unwanted inharmonic audio aliasing that can be mitigate
 
 Note that only the XMOD input is upsampled to the oversample rate. The other inputs can be driven at audio rates, but they are not upsampled.
 
-See [Anti-aliasing via oversampling](plugin.md#anti-aliasing-via-oversampling) for more information.
+See [Anti-aliasing via oversampling](plugin.md#Anti-aliasing-via-oversampling) for more information.
 
 ### GATE (envelope gate) input
 The internal envelope is triggered on the leading edge of a gate. The envelope proceeds through the attack, decay, and sustain stages for as long as the gate remains high. The gate may also sync the VCO depending on how the SYNC/RTRG input is configured.
@@ -196,7 +196,7 @@ The 0-10V envelope is output here. The mode of the output is controlled by the s
 The output of the VCA is output here. This is the modulated VCO output, after being attenuated by the VCA.
 
 ### Standard Venom Context Menus
-[Venom Themes](plugin.md#themes), [Custom Names](plugin.md#custom-names), and [Parameter Locks and Custom Defaults](plugin.md#parameter-locks-and-custom-defaults) are available via standard Venom context menus.
+[Venom Themes](plugin.md#Themes), [Custom Names](plugin.md#Custom-Names), and [Parameter Locks and Custom Defaults](plugin.md#Parameter-Locks-and-Custom-Defaults) are available via standard Venom context menus.
 
 ### Bypass
 

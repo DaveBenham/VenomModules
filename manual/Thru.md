@@ -7,7 +7,7 @@ Nothing special here - just taking advantage of VCV Rack's built in capability t
 Each input starting with the 2nd is normalled to the output above, with a delay of 1 sample added. So an input at port 1 with an output at port 5 will yield 4 sample delays, plus the delay introduced by the module itself, for a total of 5.
 
 ### Standard Venom Context Menus
-[Venom Themes](plugin.md#themes), [Custom Names](plugin.md#custom-names), and [Parameter Locks and Custom Defaults](plugin.md#parameter-locks-and-custom-defaults) are available via standard Venom context menus.
+[Venom Themes](plugin.md#Themes), [Custom Names](plugin.md#Custom-Names), and [Parameter Locks and Custom Defaults](plugin.md#Parameter-Locks-and-Custom-Defaults) are available via standard Venom context menus.
 
 ### Bypass
 Each input is passed to the output below when the module is bypassed. However, the inputs are ***not*** normalled to the output above when bypassed.

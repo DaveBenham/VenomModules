@@ -180,7 +180,7 @@ By default the number of output channels is minimized to match the selected numb
 A module context menu option is available to disable the output channel minimization. In this case the effective input channels map directly to the output channels. Unused input channels become constant 0V in the output.
 
 ### Standard Venom Context Menus
-[Venom Themes](plugin.md#themes), [Custom Names](plugin.md#custom-names), and [Parameter Locks and Custom Defaults](plugin.md#parameter-locks-and-custom-defaults) are available via standard Venom context menus.
+[Venom Themes](plugin.md#Themes), [Custom Names](plugin.md#Custom-Names), and [Parameter Locks and Custom Defaults](plugin.md#Parameter-Locks-and-Custom-Defaults) are available via standard Venom context menus.
 
 ### Bypass
 

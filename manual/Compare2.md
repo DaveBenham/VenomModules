@@ -54,7 +54,7 @@ Specifies the amount of oversampling used to mitigate aliasing that can be intro
 
 There is also a module context menu option to select the quality of the filters used for oversampling.
 
-See [Anti-aliasing via oversampling](plugin.md#anti-aliasing-via-oversampling) for more information.
+See [Anti-aliasing via oversampling](plugin.md#Anti-aliasing-via-oversampling) for more information.
 
 ### Comparator Outputs
 
@@ -116,7 +116,7 @@ There is a module context menu option to change which polyphonic channels are mo
 - **Single channel 1 through 16** - Only the specified channel is monitored
 
 ### Standard Venom Context Menus
-[Venom Themes](plugin.md#themes), [Custom Names](plugin.md#custom-names), and [Parameter Locks and Custom Defaults](plugin.md#parameter-locks-and-custom-defaults) are available via standard Venom context menus.
+[Venom Themes](plugin.md#Themes), [Custom Names](plugin.md#Custom-Names), and [Parameter Locks and Custom Defaults](plugin.md#Parameter-Locks-and-Custom-Defaults) are available via standard Venom context menus.
 
 ### Bypass
 

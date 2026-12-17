@@ -13,7 +13,7 @@ Bay Output and Bay Norm each have a context menu option to specify the Bay Input
 The Bay Input source is identified by the numeric VCV module instance ID, shown within parentheses in the context menu. The user defined Bay Input name is displayed before the numeric ID, and makes it easier to keep track of which Input is linked to which Output/Norm. Changing the name of a Bay Input does not break the link.
 
 ### Port Names / Labels
-Each port on a Bay Input/Output/Norm can be given a user defined name via the [standard Venom port context menu](plugin.md#custom-names). The port name is displayed as a label above the port, except the Bay Norm input name does not appear as a label - it only appears as hover text.
+Each port on a Bay Input/Output/Norm can be given a user defined name via the [standard Venom port context menu](plugin.md#Custom-Names). The port name is displayed as a label above the port, except the Bay Norm input name does not appear as a label - it only appears as hover text.
 
 #### Bay Input default port names
 The factory default input port name is always "Port " followed by the port number.

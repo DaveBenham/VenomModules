@@ -56,7 +56,7 @@ If this port is patched, then the V/Oct input is quantized to the nearest harmon
 The final computed partial is converted into a delta V/Oct and added to the ROOT to establish the final output V/Oct value.
 
 ### Standard Venom Context Menus
-[Venom Themes](plugin.md#themes), [Custom Names](plugin.md#custom-names), and [Parameter Locks and Custom Defaults](plugin.md#parameter-locks-and-custom-defaults) are available via standard Venom context menus.
+[Venom Themes](plugin.md#Themes), [Custom Names](plugin.md#Custom-Names), and [Parameter Locks and Custom Defaults](plugin.md#Parameter-Locks-and-Custom-Defaults) are available via standard Venom context menus.
 
 ### Bypass
 

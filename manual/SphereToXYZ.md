@@ -24,7 +24,7 @@ Oversampling uses significant CPU resources, so it is best to use the minimum ov
 
 There is also a context menu option to select the quality of the filters used for oversampling.
 
-See [Anti-aliasing via oversampling](plugin.md#anti-aliasing-via-oversampling) for more information.
+See [Anti-aliasing via oversampling](plugin.md#Anti-aliasing-via-oversampling) for more information.
 
 ### r input
 This represents the radial distance r. Negative r values are accepted.
@@ -54,7 +54,7 @@ This represents the y cartesian coordinate, after conversion.
 This represents the z cartesian coordinate, after conversion.
 
 ### Standard Venom Context Menus
-[Venom Themes](plugin.md#themes), [Custom Names](plugin.md#custom-names), and [Parameter Locks and Custom Defaults](plugin.md#parameter-locks-and-custom-defaults) are available via standard Venom context menus.
+[Venom Themes](plugin.md#Themes), [Custom Names](plugin.md#Custom-Names), and [Parameter Locks and Custom Defaults](plugin.md#Parameter-Locks-and-Custom-Defaults) are available via standard Venom context menus.
 
 ### Bypass
 All outputs are constant monophonic 0V when Sphere To XYZ is bypassed.

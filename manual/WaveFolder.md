@@ -31,7 +31,7 @@ Wave folding, ring modulation, and amplitude modulation can introduce many harmo
 
 There is also a context menu option to select the quality of the filters used for oversampling.
 
-See [Anti-aliasing via oversampling](plugin.md#anti-aliasing-via-oversampling) for more information.
+See [Anti-aliasing via oversampling](plugin.md#Anti-aliasing-via-oversampling) for more information.
 
 By default, oversampling is applied to all inputs.
 
@@ -94,7 +94,7 @@ The input is always oversampled at the level selected by the OverSample button.
 This is the final result of the wave folding.
 
 ### Standard Venom Context Menus
-[Venom Themes](plugin.md#themes), [Custom Names](plugin.md#custom-names), and [Parameter Locks and Custom Defaults](plugin.md#parameter-locks-and-custom-defaults) are available via standard Venom context menus.
+[Venom Themes](plugin.md#Themes), [Custom Names](plugin.md#Custom-Names), and [Parameter Locks and Custom Defaults](plugin.md#Parameter-Locks-and-Custom-Defaults) are available via standard Venom context menus.
 
 ### Bypass
 The poly input is passed through to the output if Wave Folder is bypassed.

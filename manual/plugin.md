@@ -1,13 +1,13 @@
-This is the documentation for the Venom plugin [version 2.17.6](changelog.md) containing free modules for VCV Rack. This page documents features that are common to all Venom modules. The [Module List](#module-list) at the end includes documentation links for each individual module in the plugin.
+This is the documentation for the Venom plugin [version 2.17.6](changelog.md) containing free modules for VCV Rack. This page documents features that are common to all Venom modules. The [Module List](#Module-List) at the end includes documentation links for each individual module in the plugin.
 
-[Color Coded Ports](#color-coded-ports)  
-[Themes](#themes)  
-[Custom Names](#custom-names)  
-[Parameter Locks and Custom Defaults](#parameter-locks-and-custom-defaults)  
-[Venom Expander Modules](#venom-expander-modules)  
-[Anti-aliasing via oversampling](#anti-aliasing-via-oversampling)  
-[Acknowledgments](#acknowledgments)  
-[Module List](#module-list)
+[Color Coded Ports](#Color-Coded-Ports)  
+[Themes](#Themes)  
+[Custom Names](#Custom-Names)  
+[Parameter Locks and Custom Defaults](#Parameter-Locks-and-Custom-Defaults)  
+[Venom Expander Modules](#Venom-Expander-Modules)  
+[Anti-aliasing via oversampling](#Anti-aliasing-via-oversampling)  
+[Acknowledgments](#Acknowledgments)  
+[Module List](#Module-List)
 
 ## Color Coded Ports
 All polyphonic ports use brass cores, while monophonic ports use steel cores.

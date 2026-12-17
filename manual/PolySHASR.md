@@ -18,7 +18,7 @@ This color coded button controls how much oversampling is applied to minimize al
 
 There is also a context menu option to select the quality of the filters used for oversampling.
 
-See [Anti-aliasing via oversampling](plugin.md#anti-aliasing-via-oversampling) for more information.
+See [Anti-aliasing via oversampling](plugin.md#Anti-aliasing-via-oversampling) for more information.
 
 ### RND (Random Range) button
 This color coded button controls the output range of the internal random number generator
@@ -77,7 +77,7 @@ If both are polyphonic but the Trig input has fewer channels, then the extra cha
 By default all held values are stored with the patch and restored upon patch load. This feature can be disabled via the "Save held values" module context menu option.
 
 ### Standard Venom Context Menus
-[Venom Themes](plugin.md#themes), [Custom Names](plugin.md#custom-names), and [Parameter Locks and Custom Defaults](plugin.md#parameter-locks-and-custom-defaults) are available via standard Venom context menus.
+[Venom Themes](plugin.md#Themes), [Custom Names](plugin.md#Custom-Names), and [Parameter Locks and Custom Defaults](plugin.md#Parameter-Locks-and-Custom-Defaults) are available via standard Venom context menus.
 
 ### Bypass
 

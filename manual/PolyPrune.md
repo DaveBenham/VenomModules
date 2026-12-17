@@ -104,7 +104,7 @@ Set the Sort to SEL Ascending.
 The final output will have the channels with the minimum and maximum voltages found between 1 and 3 volts. If there is only 1 voltage within the range, there will only be one channel in the output. If no channels are within the range, then the output will be 1 channel at 0V. You can use the WinComp A=B output to detect that none of the voltages are within the range.
 
 ### Standard Venom Context Menus
-[Venom Themes](plugin.md#themes), [Custom Names](plugin.md#custom-names), and [Parameter Locks and Custom Defaults](plugin.md#parameter-locks-and-custom-defaults) are available via standard Venom context menus.
+[Venom Themes](plugin.md#Themes), [Custom Names](plugin.md#Custom-Names), and [Parameter Locks and Custom Defaults](plugin.md#Parameter-Locks-and-Custom-Defaults) are available via standard Venom context menus.
 
 ### Bypass
 

@@ -19,7 +19,7 @@ If the Spread Count is n, then the first n output channels are reserved for the 
 Say input ports 1 and 2 are patched and the Spread Count is 3. The first gate received for port 1 is assigned to Gate output channel 1, and the sampled CV is assigned to CV output channel 1. The second port 1 gate received and associated CV are assigned to output channels 2. The third pair are assigned to channels 3. After that the channels wrap so the fourth pair are assigned to channel 1 again. The gate and CV values for input ports 2 are distributed across output channels 4 through 6.
 
 ### Standard Venom Context Menus
-[Venom Themes](plugin.md#themes), [Custom Names](plugin.md#custom-names), and [Parameter Locks and Custom Defaults](plugin.md#parameter-locks-and-custom-defaults) are available via standard Venom context menus.
+[Venom Themes](plugin.md#Themes), [Custom Names](plugin.md#Custom-Names), and [Parameter Locks and Custom Defaults](plugin.md#Parameter-Locks-and-Custom-Defaults) are available via standard Venom context menus.
 
 ### Bypass
 All outputs are monophonic 0V if Spread Merge is bypassed.

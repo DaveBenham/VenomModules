@@ -17,7 +17,7 @@ The Stereo input channels are split in half, with the first half going to the Le
 The Stereo input usually comes from a polyphonic output of your module that does not have built in stereo support.
 
 ### Standard Venom Context Menus
-[Venom Themes](plugin.md#themes), [Custom Names](plugin.md#custom-names), and [Parameter Locks and Custom Defaults](plugin.md#parameter-locks-and-custom-defaults) are available via standard Venom context menus.
+[Venom Themes](plugin.md#Themes), [Custom Names](plugin.md#Custom-Names), and [Parameter Locks and Custom Defaults](plugin.md#Parameter-Locks-and-Custom-Defaults) are available via standard Venom context menus.
 
 ### Bypass
 All outputs are monophonic 0V if Stereo Merge Split is bypassed.

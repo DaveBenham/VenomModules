@@ -314,7 +314,7 @@ Patches that were created during the bugged period default to disabling the fix 
 Adds a [Rhythm Explorer CV Expander](REXCV.md) to either the left or right of the Rhythm Explorer. Each expander provides three channels of randomly generated stepped CV for each division. The randomly generated CV repeats in a pattern the same way as the Rhythm Explorer division gates. Up to two expanders can be added, one on either side, for a total of 6 CV channels per division.
 
 #### Standard Venom Context Menus
-[Venom Themes](plugin.md#themes) are available via standard Venom context menus. But Rhythm Explorer has its own design for limited parameter locking, so the standard parameter locking menus are not available. Neither are custom default options available for parameters.
+[Venom Themes](plugin.md#Themes) are available via standard Venom context menus. But Rhythm Explorer has its own design for limited parameter locking, so the standard parameter locking menus are not available. Neither are custom default options available for parameters.
 
 ### Bypass
 All outputs are monophonic 0V when the module is bypassed.

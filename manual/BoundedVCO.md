@@ -82,7 +82,7 @@ The bipolar Pulse output is high at +5V when the triangle is rising, and -5V whe
 The triangle output may be unipolar or bipolar, depending on the upper and lower bounds. The output is nominally clamped between the upper and lower bounds, which can range between -12V and 12V. However, the output may temporarily stray beyond those bounds.
 
 ### Standard Venom Context Menus
-[Venom Themes](plugin.md#themes), [Custom Names](plugin.md#custom-names), and [Parameter Locks and Custom Defaults](plugin.md#parameter-locks-and-custom-defaults) are available via standard Venom context menus.
+[Venom Themes](plugin.md#Themes), [Custom Names](plugin.md#Custom-Names), and [Parameter Locks and Custom Defaults](plugin.md#Parameter-Locks-and-Custom-Defaults) are available via standard Venom context menus.
 
 ### Bypass
 

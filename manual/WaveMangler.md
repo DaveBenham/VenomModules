@@ -24,7 +24,7 @@ Wave shaping can introduce undesired digital aliasing in the output. Aliasing ca
 - x16 (dark blue)
 - x32 (purple)
 
-See [Anti-aliasing via oversampling](plugin.md#anti-aliasing-via-oversampling) for more information.
+See [Anti-aliasing via oversampling](plugin.md#Anti-aliasing-via-oversampling) for more information.
 
 ### OUT CLIP (output clipping) button
 
@@ -137,7 +137,7 @@ The summarized order of operations below is for those intrepid few that want to 
 11) If oversampling is enabled then the output is passed through a band limiting low pass filter to remove high frequency output that would be aliased after downsampling, and then the output is downsampled
 
 ### Standard Venom Context Menus
-[Venom Themes](plugin.md#themes), [Custom Names](plugin.md#custom-names), and [Parameter Locks and Custom Defaults](plugin.md#parameter-locks-and-custom-defaults) are available via standard Venom context menus.
+[Venom Themes](plugin.md#Themes), [Custom Names](plugin.md#Custom-Names), and [Parameter Locks and Custom Defaults](plugin.md#Parameter-Locks-and-Custom-Defaults) are available via standard Venom context menus.
 
 ### Bypass
 If Wave Mangler is bypassed then all channels of the Wave input are passed through to the Wave output unchanged.
