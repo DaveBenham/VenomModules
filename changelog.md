@@ -1,4 +1,4 @@
-# [Venom plugin](plugin.md) Changelog
+# [Venom plugin](README.md) Changelog
 
 ## 2.17.6 (2026-09-18)
 ### New Modules
