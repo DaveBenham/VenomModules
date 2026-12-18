@@ -1,6 +1,6 @@
 # [Venom plugin](plugin.md) Changelog
 
-## 2.17.7 (????-??-??)
+## 2.17.7 (2026-12-18)
 ### Enhancements
 - Incorporate Venom documentation into the VCV Library
 - Shaped VCA:
