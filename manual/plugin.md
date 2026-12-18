@@ -1,4 +1,4 @@
-This is the documentation for the Venom plugin [version 2.17.6](changelog.md) containing free modules for VCV Rack. This page documents features that are common to all Venom modules. The [Module List](#Module-List) at the end includes documentation links for each individual module in the plugin.
+This is the documentation for the Venom plugin [version 2.17.7](changelog.md) containing free modules for VCV Rack. This page documents features that are common to all Venom modules. The [Module List](#Module-List) at the end includes documentation links for each individual module in the plugin.
 
 [Color Coded Ports](#Color-Coded-Ports)  
 [Themes](#Themes)  

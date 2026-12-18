@@ -1,35 +1,5 @@
 # [Venom plugin](plugin.md) Changelog
 
-## 2.18.0dev (????-??-??)
-### Enhancements
-- Incorporate Venom documentation into the VCV Library
-- XM-OP: 
-  - New option to double XMOD and Feedback CV so 10 volts peak to peak can cover entire depth and feedback knob range
-  - Clarified RM and AM behavior in documentation
-- Allow 0 recursive passes (same as module bypass)
-  - Recurse
-  - Recurse Stereo
-- Add new Phase Threshold Soft Sync mode (generates subharmonics if follower is lower than leader)
-  - VCO Lab
-  - VCO Unit
-- Improve AC coupling CPU usage when oversampled and/or improve AC coupling behavior
-  - DASE
-  - Logic
-  - Mix 4
-  - Mix 4 Stereo
-  - Multimode Filter
-  - Octaver
-  - VCA Mix 4
-  - VCA Mix 4 Stereo
-  - VCO Lab
-  - VCO Unit
-  - Wave Mangler
-  - Wave Multiplier
-  - XM-OP
-
-### Bug Fix
-- XM-OP: Fixed envelope release profile when attack aborted prior to reaching sustain level
-
 ## 2.17.6 (2026-09-18)
 ### New Modules
 - Random
