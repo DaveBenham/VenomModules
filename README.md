@@ -1,3 +1,6 @@
+# *IMPORTANT NOTICE*
+*The documentation in this README.md as well as all associated documentation within the doc folder are no longer being maintained. The official documentation for Venom v2.17.7 and beyond has been transferred to the [VCV Library](https://library.vcvrack.com/Venom#manual). The source for this new documentation is maintained in the manual folder of this repository.*
+
 # Venom
 Venom modules [version 2.17.6](changelog.md) for VCV Rack 2 are copyright 2023, 2024, 2025, 2026 Dave Benham and licensed under GNU General Public License version 3.
 
