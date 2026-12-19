@@ -1,5 +1,9 @@
 Uses polyphony to recursively process an input via SEND and RETURN up to 16 times. Polyphonic inputs may be used, which will limit the number of recursion passes to less than 16 for each input channel. There are no limits placed on any of the input or output voltages.
 
+Here Omri Cohen demonstrates a few ways Recurse can be used
+
+https://www.youtube.com/watch?v=8Q_9Yqmm9Zk
+
 ### Recursion Count knob and display
 
 Specifies how many recursion passes should be applied to each input channel. The input channel count mulitiplied by the recursion count must be less than or equal to 16, else some input channels will be dropped.
