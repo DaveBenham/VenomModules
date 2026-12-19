@@ -179,101 +179,23 @@ The envelopes are output here. The small button beside the label configures the 
 Retrigger and ASR Rise behavior can be modified by patching one or more of the stage gate outputs into the TRIG and/or GATE inputs. These configurations take advantage of VCV's stackable input ports. Note that the patched stage output(s) must be configured to produce a gate for these configurations to work.
 
 #### Non-looping Mode 1
-- Feedback: *None*
-  - AD Trigger
-    - Rise To Full: *Yes*
-    - Rise Retrigger: *No*
-    - Sustain At Full: *No**
-    - Fall Retrigger: *From current*
-  - ASR Gate
-    - Rise To Full: *While gate high*
-    - Sustain At Full: *While gate high*
-    - Fall Retrigger: *From current*
-- Feedback: *Rise->Gate*
-  - AD Trigger
-    - Rise To Full: *Yes*
-    - Rise Retrigger: *No*
-    - Sustain At Full: *No**
-    - Fall Retrigger: *From current*
-  - ASR Gate
-    - Rise To Full: *Yes*
-    - Sustain At Full: *While gate high*
-    - Fall Retrigger: *From current*
-- Feedback: *Rise->Trig, Fall->Trig*
-  - AD Trigger
-    - Rise To Full: *Yes*
-    - Rise Retrigger: *No*
-    - Sustain At Full: *No**
-    - Fall Retrigger: *No*
-  - ASR Gate
-    - Rise To Full: *While gate high*
-    - Sustain At Full: *While gate high*
-    - Fall Retrigger: *No*
-- Feedback: *Rise->Gate, Sus->Trig, Fall->Trig*
-  - AD Trigger
-    - Rise To Full: *Yes*
-    - Rise Retrigger: *No*
-    - Sustain At Full: *No**
-    - Fall Retrigger: *No*
-  - ASR Gate
-    - Rise To Full: *Yes*
-    - Sustain At Full: *While gate high*
-    - Fall Retrigger: *No*
+|Mode|Feedback|AD Trig Rise To Full|AD Trig Rise Retrigger|AD Trig Sustain At Full|AD Trig Fall Retrigger|ASR Gate Rise To Full|ASR Gate Sustain At Full|ASR Gate Fall Retrigger|
+|:---:|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|1|None|Yes|No|No*|From current|While gate high|While gate high|From current|
+|1|RISE&xrarr;GATE|Yes|No|No*|From current|Yes|While gate high|From current|
+|1|RISE&xrarr;TRIG FALL&xrarr;TRIG|Yes|No|No*|No|While gate high|While gate high|No|
+|1|RISE&xrarr;GATE SUS&xrarr;TRIG FALL&xrarr;TRIG|Yes|No|No*|No|Yes|While gate high|No|
 
 \* An AD envelope will sustain 10V if a high GATE is received after the AD is triggered by TRIG  
 
 #### Non-looping Mode 2
-
-- Feedback: *None*
-  - AD Trigger
-    - Rise To Full: *Yes*
-    - Rise Retrigger: *From 0*
-    - Sustain At Full: *No*
-    - Fall Retrigger: *From 0*
-  - ASR Gate
-    - Rise To Full: *While gate high*
-    - Sustain At Full: *While gate high*
-    - Fall Retrigger: *From 0*
-- Feedback: *Rise->Trig*
-  - AD Trigger
-    - Rise To Full: *Yes*
-    - Rise Retrigger: *No*
-    - Sustain At Full: *No*
-    - Fall Retrigger: *From 0*
-  - ASR Gate
-    - Rise To Full: *While gate high*
-    - Sustain At Full: *While gate high*
-    - Fall Retrigger: *From 0*
-- Feedback: *Rise->Gate*
-  - AD Trigger
-    - Rise To Full: *Yes*
-    - Rise Retrigger: *No*
-    - Sustain At Full: *No*
-    - Fall Retrigger: *From 0*
-  - ASR Gate
-    - Rise To Full: *Yes*
-    - Sustain At Full: *While gate high*
-    - Fall Retrigger: *From 0*
-- Feedback: *Rise->Trig, Sus->Trig, Fall->Trig*
-  - AD Trigger
-    - Rise To Full: *Yes*
-    - Rise Retrigger: *No*
-    - Sustain At Full: *No*
-    - Fall Retrigger: *No*
-  - ASR Gate
-    - Rise To Full: *While gate high*
-    - Sustain At Full: *While gate high*
-    - Fall Retrigger: *No*
-- Feedback: *Rise->Gate, Sus->Trig, Fall->Trig*
-  - AD Trigger
-    - Rise To Full: *Yes*
-    - Rise Retrigger: *No*
-    - Sustain At Full: *No*
-    - Fall Retrigger: *No*
-  - ASR Gate
-    - Rise To Full: *Yes*
-    - Sustain At Full: *While gate high*
-    - Fall Retrigger: *No*
+|Mode|Feedback|AD Trig Rise To Full|AD Trig Rise Retrigger|AD Trig Sustain At Full|AD Trig Fall Retrigger|ASR Gate Rise To Full|ASR Gate Sustain At Full|ASR Gate Fall Retrigger|
+|:---:|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|2|None|Yes|From 0|No|From 0|While gate high|While gate high|From 0|
+|2|RISE&xrarr;TRIG|Yes|No|No|From 0|While gate high|While gate high|From 0|
+|2|RISE&xrarr;GATE|Yes|No|No|From 0|Yes|While gate high|From 0|
+|2|RISE&xrarr;TRIG SUS&xrarr;TRIG FALL&xrarr;TRIG|Yes|No|No|No|While gate high|While gate high|No|
+|2|RISE&xrarr;GATE SUS&xrarr;TRIG FALL&xrarr;TRIG|Yes|No|No|No|Yes|While gate high|No|
 
 ### Timed gate generator
 
