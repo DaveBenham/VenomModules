@@ -1,4 +1,4 @@
-Adds another channel of CV to [Linear Merge](LinearMerge.mc). The expander must be placed to the right of a parent Linear Merge. The upper left LED light glows yellow if the expander is successfully paired with a parent Linear Merge.
+Adds another channel of CV to [Linear Merge](LinearMerge.md). The expander must be placed to the right of a parent Linear Merge. The upper left LED light glows yellow if the expander is successfully paired with a parent Linear Merge.
 
 The CV controls, inputs, and outputs behave identically to Linear Merge with one exception. The bottom square CV selector button has an extra **Prev (Previous)** option, meaning the expander selects from the same position as the CV selector to its left.
 
