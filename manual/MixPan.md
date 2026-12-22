@@ -6,6 +6,6 @@ Each CV input has an associated CV attenuverter. The CV is added to the knob val
 
 The CV inputs support polyphonic cables.
 
-Pan is only available to stereo mix modules [Mix 4 Stereo](Mix4Stereo.ms) and [VCA Mix 4 Stereo](VCAMix4Stereo.md). Only one Pan module can be used per mix module.
+Pan is only available to stereo mix modules [Mix 4 Stereo](Mix4Stereo.md) and [VCA Mix 4 Stereo](VCAMix4Stereo.md). Only one Pan module can be used per mix module.
 
 More general information is available at the [Mix Expanders page](mix_expanders.md).
