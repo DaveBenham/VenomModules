@@ -12,4 +12,4 @@ Offsets are often used for converting unipolar signals to bipolar, or vice-versa
 
 Only one Offset expander can be used per mix module.
 
-More general information is available at the [Mix Expanders page](mix_expanders).
+More general information is available at the [Mix Expanders page](mix_expanders.md).
