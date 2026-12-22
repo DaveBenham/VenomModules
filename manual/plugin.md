@@ -133,7 +133,7 @@ Finally thanks to Ewan Hemingway. Through discussions and studying the Befaco Ev
 [Multi Split](MultiSplit.md)  
 [Multimode Filter](SVF.md)  
 [NORSIQ - Non-Octave Repeating Scale Intervallic Quantizer](NORS_IQ.md)  
-[NORSIQ Chord To Scale](NORSIQ_Chord2Scale.md)  
+[NORSIQ Chord To Scale](NORSIQChord2Scale.md)  
 [Null Cable](NullCable.md)  
 [Octaver](Octaver.md)  
 [Pan 3D](Pan3D.md)  
