@@ -1,9 +1,9 @@
 Mute individual channels of two polyphonic inputs via buttons or CV.
 
 ### Polyphony channel count
-The module context menu has a "Polyphony Channel count" option that determines the number of polyphony channels at each output.
+The module context menu has a "Polyphony channel count" option that determines the number of polyphony channels at each output.
 
-The default value of "Auto" computes the output channel count as the maximum channel count found across the IN 1 and IN 2 polyphonic inputs. If neither input is patched than the output channel count is 16.
+The default value of "Auto" computes the output channel count as the maximum channel count found across the IN 1 and IN 2 polyphonic inputs. If neither input is patched then the output channel count is 16.
 
 A value between 1 and 16 sets the output channel count directly, regardless how many channels are at the inputs.
 
@@ -38,7 +38,7 @@ Defines the behavior of polyphonic Gate inputs.
 Controls whether mute actions are instantaneous or slewed.
 
 - **Off** ***(dark gray, default)*** - mute actions are instantaneous, which is generally good for CV
-- **On** ***(yellow)*** - mute actions are slewed, taking 100 msec to fade in or out. Good for audio to prevent pops when muting or unmuting.
+- **On** ***(yellow)*** - mute actions are slewed, taking 10 msec to fade in or out. Good for audio to prevent pops when muting or unmuting.
 
 ### IN 1 and IN 2 polyphonic inputs
 The polyphonic inputs to be selectively muted.

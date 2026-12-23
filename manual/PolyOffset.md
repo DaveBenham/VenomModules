@@ -1,11 +1,11 @@
 Provides an offset control for each channel of a polyphonic signal. For each polyphonic output channel, the channel's knob voltage is added to the input voltage to get the final output voltage.
 
 ### Offset knobs
-There is one offset knob for each of the possible polyphonic channels. The default (initialize) value for all knobs always starts out at 0 volts. Of course the default can be overriden by the standard Venom parameter context menu option.
+There is one offset knob for each of the possible polyphonic channels. The default (initialize) value for all knobs always starts out at 0 volts. Of course the default can be overridden by the standard Venom parameter context menu option.
 
 The module context menu has the following options to configure the behavior of the knobs:
 
-#### Knob Range
+#### Offset Range
 Determines the minimum and maximum voltage of the knobs.
 - **0-1 V**
 - **0-2 V**

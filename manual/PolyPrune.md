@@ -31,24 +31,24 @@ Selects which channels to preserve from the stage 1 result
 #### START knob and CV input
 Selects which channel to start with, ranging from 1 to 16. The bipolar CV is scaled at 1 channel per 0.5V, and is additive with the knob value. The final effective start position is clamped to a value between 1 and the number of channels in the stage 1 Select result.
 
-The effective Start value is listed in the module context menu as a "Start" value. Note this is the instantaneous value the moment the menu is opened. The value is not updated while the menu is open.
+The effective Start value is listed in the module context menu as an "Effective start" value. Note this is the instantaneous value the moment the menu is opened. The value is not updated while the menu is open.
 
 #### COUNT knob and CV input
-Selects how many channels to preserve. The knob value ranges from -16 to 16, with the default noon value at 0 (All). The bipolar CV is scaled at 1 channel per 0.5V, and is additive with the knob value. The final effective count value is clamped between 1 and the number of channels in the stage 1 result.
-
-The effective Count value is listed in the module context menu as a "Count" value. Note this is the instantaneous value the moment the menu is opened. The value is not updated while the menu is open.
+Selects how many channels to preserve. The knob value ranges from -16 to 16, with the default noon value at 0 (All). The bipolar CV is scaled at 1 channel per 0.5V, and is additive with the knob value. The final effective count value is clamped to &pm; the number of channels in the stage 1 result.
 
 A positive effective count begins with the effective Start value and counts up, wrapping back to the 1st channel after reaching the end of the stage 1 result. A negative count begins with the Start value and counts down, wrapping to the last channel after reaching the beginning of the stage 1 result. A value of 0 represents All channels, beginning with the Start value and counting up, wrapping as needed.
+
+The effective Count value is listed in the module context menu as an "Effective count" value. Note this is the instantaneous value the moment the menu is opened. The value is not updated while the menu is open.
 
 ### SORT square switch
 Controls when and how channels will be sorted
 - **Off** ***(default)*** - the channel orders are preserved throughout the entire process
-- **In Ascending** - the input channels are sorted by voltage ascending, prior to the stage 1 selection
-- **In Descending** - the input channels are sorted by voltage descending, prior to the stage 1 selection
-- **SEL Ascending** - the stage 1 selection result is sorted by voltage ascending, prior to perfoming the stage 2 selection
-- **SEL Descending** - the stage 1 selection result is sorted by voltage descending, prior to perfoming the stage 2 selection
-- **Out Ascending** - the final stage 2 result is sorted by voltage ascending, prior to being sent to the output
-- **Out Descending** - the final stage 2 result is sorted by voltage descending, prior to being sent to the output
+- **IN &uarr;** ***(Input ascending)** - the input channels are sorted by voltage ascending, prior to the stage 1 selection
+- **IN &darr;** ***(Input descending)*** - the input channels are sorted by voltage descending, prior to the stage 1 selection
+- **SEL &uarr;** ***(Selection ascending)*** - the stage 1 selection result is sorted by voltage ascending, prior to performing the stage 2 selection
+- **SEL &darr;** ***(Selection descending)*** - the stage 1 selection result is sorted by voltage descending, prior to performing the stage 2 selection
+- **OUT &uarr;** ***(Out ascending)*** - the final stage 2 result is sorted by voltage ascending, prior to being sent to the output
+- **OUT &darr;** ***(Out descending)*** - the final stage 2 result is sorted by voltage descending, prior to being sent to the output
 
 ### IN input
 The polyphonic input to be pruned.
@@ -57,14 +57,14 @@ The polyphonic input to be pruned.
 The final result after performing stage 2 and any sorting.
 
 ### Usage notes
-There are many ways in which the Poly Mute can be used. Here are just a few examples.
+There are many ways in which the Poly Prune can be used. Here are just a few examples.
 
 #### Manually select which channels to preserve, after they have been sorted
 Use a Venom [Poly Mute](PolyMute.md) to create high gates for each channel you want to preserve. Send the poly input into the Poly Mute IN 1 so you can see which channels are available, and set any channels you want pruned to red, and any channels you want preserved to white. The Out 2 output will have a high gate for each channel you want preserved. Feed the Out 2 output to the Poly Prune Select Gates input.
 
 Set the Start to 1 and the Count to 0 (All)
 
-Patch the original poly input to the Poly Mute IN input. This configuration gives you the option to sort the input channels before the stage 1 selection is applied, so you are effectively selecting sorted channels on the Poly Mute.
+Patch the original poly input to the Poly Prune IN input. This configuration gives you the option to sort the input channels before the stage 1 selection is applied, so you are effectively selecting sorted channels on the Poly Mute.
 
 #### Select two channels containing the minimum and maximum voltage.
 Patch the poly input to the Poly Prune IN input
@@ -88,7 +88,7 @@ Use Venom [WinComp](WinComp.md) to create high gates for the channels that meet 
 
 Set the Poly Prune Start to 1 and the Count to 0 (All)
 
-Patch the original poly input to a Venom [Thru](Thru.md) (or any other module) to create a 1 sample delay so the signal remains in sync with the WinComp gates. Patch the delayd signal to the Poly Mute IN input.
+Patch the original poly input to a Venom [Thru](Thru.md) (or any other module) to create a 1 sample delay so the signal remains in sync with the WinComp gates. Patch the delayed signal to the Poly Prune IN input.
 
 If you want the output channels to be sorted, use either the SEL or OUT sorting options.
 
