@@ -9,12 +9,12 @@ This button glows red when the Bypass state is active (meaning the controlled mo
 
 By default, each time the button is pressed, it toggles the current Bypass state.
 
-If the Momentary button is active, then the button temporarily inverts the current Bypass state while it is held, and restores to the previous state when released.
+If the Momentary button is active, then the button behavior is dependent on whether the TRIG CV input is patched or not. If not patched, then Bypass is active while the button is pressed, and inactive while not pressed. If the CV input is patched then the button temporarily inverts the current Bypass state while it is held, and restores to the previous state when released.
 
 ### M (Button Momentary mode) button
-This color coded button controls whether the trigger button acts as a toggle trigger, or a momentary inverting gate.
+This color coded button controls whether the trigger button acts as a toggle trigger, or a momentary gate.
 - **Off (gray)** (default) - The button toggles the Bypass state each time it is pressed
-- **On (yellow)** - The button momentarily inverts the current Bypass state while it is pressed, and reverts to the prior state when released
+- **On (yellow)** - The button is a momentary gate that bypasses or inverts while pressed, depending on whether the CV input is patched.
 
 ### G (CV Gate mode) button
 This color coded button controls whether trigger CV input acts as a gate or a toggle trigger.

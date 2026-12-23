@@ -9,7 +9,7 @@ A hybrid polyphonic AD (Attack|Decay) and ASR (Attack|Sustain|Release) envelope 
 * Changing a stage shape does not alter the overall time
 * Multiple modes with different retrigger options: retrigger from 0 or current level
 * Configurable Rise, Fall, and Sustain stage outputs indicate different events within the envelope
-* Gate outputs can be used to convert triggers into precicely timed gates or delayed gates
+* Gate outputs can be used to convert triggers into precisely timed gates or delayed gates
 * Feedback from stage gates can block retrigger behavior and/or force ASR attack to rise to full value
 * Loop options turn the envelope into a V/Oct LFO with CV control to start and stop the oscillation
 * All inputs and outputs are polyphonic with support for audio rates
@@ -43,7 +43,7 @@ The small top left **SPD** (Speed) button sets the range of the time knobs:
 - **Fast** ***(green)***: 0.00024 to 1.0 seconds
 - **Glacial** ***(purple)***: 0.707 seconds to 48.27 minutes
 
-The knob speed can be modulated by the associated CV input with attenuator. Each positive volt of CV doubles the length of the stage. Each negative volt cuts the length in half.
+The knob speed can be modulated by the associated CV input with attenuverter. Each positive volt of CV doubles the length of the stage. Each negative volt cuts the length in half.
 
 The CV can modulate the effective length beyond the limits of the current time knob configuration. However, the effective length for slow, medium, and fast speeds is always clamped to between ~0.24 msec and ~3 min. The effective length for glacial speed is clamped between 31.25 msec and 48.27 minutes.
 
@@ -150,19 +150,19 @@ Each of the stage output ports has a small button next to the label to configure
 #### RISE output
 - **Gate** ***(dark blue, default)*** Produces a high gate (10V) whenever the envelope is rising toward 10V, else low (0V) otherwise.
 - **Start trigger** ***(green)*** Produces a 1ms trigger upon entry to the Rise stage. The trigger may be shortened upon exit from the Rise stage.
-- **End trigger** ***(red)*** Produces a 1ms trigger upon exit from the Rise stage. The trigger may be shortened upon rentry to the Rise stage.
+- **End trigger** ***(red)*** Produces a 1ms trigger upon exit from the Rise stage. The trigger may be shortened upon re-entry to the Rise stage.
 
 Note that a Rise trigger is not fired if the envelope is retriggered during the Rise stage.
 
 #### SUS (Sustain) output
 - **Gate** ***(dark blue, default)*** Produces a high gate (10V) whenever the envelope is sustaining 10V, else low (0V) otherwise.
 - **Start trigger** ***(green)*** Produces a 1ms trigger upon entry to the Sustain stage. The trigger may be shortened upon exit from the Sustain stage.
-- **End trigger** ***(red)*** Produces a 1ms trigger upon exit from the Sustain stage. The trigger may be shortened upon rentry to the Sustain stage.
+- **End trigger** ***(red)*** Produces a 1ms trigger upon exit from the Sustain stage. The trigger may be shortened upon re-entry to the Sustain stage.
 
 #### FALL output
 - **Gate** ***(dark blue, default)*** Produces a high gate (10V) whenever the envelope is falling toward 0V, else low (0V) otherwise.
 - **Start trigger** ***(green)*** Produces a 1ms trigger upon entry to the Fall stage. The trigger may be shortened upon exit from the Fall stage.
-- **End trigger** ***(red)*** Produces a 1ms trigger upon exit from the Fall stage. The trigger may be shortened upon rentry to the Fall stage.
+- **End trigger** ***(red)*** Produces a 1ms trigger upon exit from the Fall stage. The trigger may be shortened upon re-entry to the Fall stage.
 - **EOC (end of cycle) trigger** ***(orange)*** Produces a 1ms trigger when the Fall stage reaches 0V. The trigger is not fired if the envelope is retriggered before reaching 0V.
 
 ### ENV (Envelope) output
@@ -198,7 +198,7 @@ Retrigger and ASR Rise behavior can be modified by patching one or more of the s
 
 ### Timed gate generator
 
-The Rise gate output can be used to convert triggers into precicely timed gates.
+The Rise gate output can be used to convert triggers into precisely timed gates.
 
 Set the Mode to dark blue mode 2, set the Rise stage output to gate mode, and set the Rise time to the desired gate length. A trigger or gate at the Trig input will generate your gate at the Rise stage output. The Fall time is irrelevant because a trigger received during the fall stage will initiate a new envelope from 0, so the generated gate will always have the correct length.
 
@@ -208,7 +208,7 @@ You can prevent triggers from initiating overlapping gates by patching the Rise 
 
 ### Delayed gate generator
 
-The Fall gate output can be used to convert triggers into precicely timed delayed gates.
+The Fall gate output can be used to convert triggers into precisely timed delayed gates.
 
 Set the Mode to dark blue mode 2, set the Fall stage output to gate mode, set the Rise time to your desired delay time, and the Fall time to your desired gate length. A trigger or gate at the Trig input will start the delay period, and then after the delay your desired gate will be sent through the Fall stage output.
 

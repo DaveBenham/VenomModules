@@ -79,7 +79,7 @@ Each logic operation has three outputs
 #### AND outputs
 - \> - High when both > OUT1 and > OUT2 are high, low when either is low
 - = - High when both = OUT1 and = OUT2 are high, low when either is low
-- < - High when both < OUT1 and < OUT1 are high, low when either is low
+- < - High when both < OUT1 and < OUT2 are high, low when either is low
 
 #### OR outputs
 - \> - High when either > OUT1 or > OUT2 is high, low when both are low
@@ -102,7 +102,7 @@ All inputs and outputs are fully polyphonic. The number of output channels is th
 
 If an input is monophonic, then the single input channel is replicated to match the output channel count.
 
-If an input has fewer channels then the outputs, then missing channels are assigned constant 0V.
+If an input has fewer channels than the outputs, then missing channels are assigned constant 0V.
 
 ### LED lights
 

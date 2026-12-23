@@ -2,7 +2,7 @@ This expander module adds additional cloned poly input/output pairs to [Clone Me
 
 The expander must be placed immediately to the right of a Clone Merge, Poly Merge, or Poly Unison. The yellow LED in the upper left indicates whether the expander has successfully connected to a parent module.
 
-Each set of polyphonic input channels is cloned to match the clone count of the parent module, and sent to the output. The number of polyphonic channels at the input should either match the number of input channels at the parent, or else 1. If the input is unpatched it is treated as a mono input with a single chanel at constant 0 volts.
+Each set of polyphonic input channels is cloned to match the clone count of the parent module, and sent to the output. The number of polyphonic channels at the input should either match the number of input channels at the parent, or else 1. If the input is unpatched it is treated as a mono input with a single channel at constant 0 volts.
 
 The GRP button above and to the right of each input port controls how the cloned channels will be grouped at the corresponding output
 - **Input channel** ***(yellow, default)*** - All the cloned channels for a given input channel will be grouped together at the output.

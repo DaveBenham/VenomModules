@@ -401,7 +401,7 @@ struct BenjolinOscWidget : VenomWidget {
     menu->addChild(createBoolPtrMenuItem("Unipolar clock input", "", &module->unipolarClock));
     menu->addChild(createIndexSubmenuItem(
       "Rungler DAC configuration",
-      {"bits 2,4,7","bits 6,7,8 (Rob Hordijks original design)"},
+      {"bits 2,4,7","bits 6,7,8 (Rob Hordijk's original design)"},
       [=]() {return module->dacMode;},
       [=](int i) {module->setDacMode(i);}
     ));

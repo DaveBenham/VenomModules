@@ -1,5 +1,10 @@
 # [Venom plugin](plugin.md) Changelog
 
+## 2.17.8 (????-??-??)
+### Bug Fixes
+- AD/ASR - Fix trigger lengths for Slow and Glacial speeds
+- WinComp 2 + Logic - Fix to allow Size 2 to be negative
+
 ## 2.17.7 (2026-12-18)
 ### Enhancements
 - Incorporate Venom documentation into the VCV Library
@@ -34,7 +39,7 @@
   - Wave Multiplier
   - XM-OP
 
-### Bug Fix
+### Bug Fixes
 - XM-OP: Fixed envelope release profile when attack aborted prior to reaching sustain level
 - Benjolin Volts Expander: Fixed issue #43 - negative bit value keyin freezes VCV, and keyin rounding to power of 2 when quantize off
 - Logic: Fixed issue #44 - poly Merge feature was unreliable
@@ -85,7 +90,7 @@
 - Widget Menu Extender: No longer mistakenly adds context menu options to commercial Venom modules.
 - Bay modules: Removed allocation actions related to label propagation from the audio thread.
 - Removed allocation actions related to name and unit string manipulation from dsp thread for all modules. Affected modules:
-  - AD_ASR Envelope Generator
+  - AD/ASR Envelope Generator
   - Multimode Filter
   - Mix modules Mix 4, Mix 4 Stereo, VCA Mix 4, and VCA Mix 4 Stereo
   - Non-Octave-Repeating Intervallic Quantizer

@@ -361,8 +361,8 @@ struct BernoulliSwitchWidget : VenomWidget {
       [=]() {return module->lightChannel;},
       [=](int i) {
         module->lightChannel = i;
-        module->lights[BernoulliSwitch::NO_SWAP_LIGHT].setBrightness(i > module->oldChannels ? false : !module->swap[i]);
-        module->lights[BernoulliSwitch::SWAP_LIGHT].setBrightness(i > module->oldChannels ? false : module->swap[i]);
+        module->lights[BernoulliSwitch::NO_SWAP_LIGHT].setBrightness(i >= module->oldChannels ? false : !module->swap[i]);
+        module->lights[BernoulliSwitch::SWAP_LIGHT].setBrightness(i >= module->oldChannels ? false : module->swap[i]);
       }
     ));
     Module* expander = module->rightExpander.module;

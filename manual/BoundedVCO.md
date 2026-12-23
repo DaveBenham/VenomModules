@@ -31,7 +31,7 @@ Bounded VCO is typically used with modulation of the upper and lower bounds, whi
 ### SWAP button
 Controls whether the lower bound is allowed to rise above the upper bound.
 - **Off** ***(dark gray, default)*** - The upper and lower bounds are not swapped if the lower bound exceeds the upper bound.
-- **On** ***(yellow)** - The upper bounds are automatically swapped if the lower bound exceeds the upper bound.
+- **On** ***(yellow)*** - The upper and lower bounds are automatically swapped if the lower bound exceeds the upper bound.
 
 ### Slope control
 The rising and falling slopes of the triangle output are specified by Frequency and Skew controls. The minimum slope magnitude is 0.001 mV per sample to prevent the oscillator from stalling.

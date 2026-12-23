@@ -107,9 +107,9 @@ struct CloneModuleWidget : VenomWidget {
     menu->addChild(new MenuSeparator());
     Module* expander = module->rightExpander.module;
     if (expander && expander->model == modelVenomAuxClone)
-      menu->addChild(createMenuLabel("Auxilliary Clone expander connected"));
+      menu->addChild(createMenuLabel("Auxiliary Clone expander connected"));
     else
-      menu->addChild(createMenuItem("Add Auxilliary Clone expander", "", [this](){addExpander(modelVenomAuxClone,this);}));
+      menu->addChild(createMenuItem("Add Auxiliary Clone expander", "", [this](){addExpander(modelVenomAuxClone,this);}));
     VenomWidget::appendContextMenu(menu);
   }
 };

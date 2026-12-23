@@ -115,7 +115,7 @@ struct AD_ASR : VenomModule {
   AD_ASR() {
     venomConfig(PARAMS_LEN, INPUTS_LEN, OUTPUTS_LEN, LIGHTS_LEN);
 
-    configSwitch<FixedSwitchQuantity>(SPEED_PARAM, 0.f, 3.f, 1.f, "Stage speed", {"Slow (0.044 - 181 sec)", "Medium (0.0027 - 11.3 sec)", "Fast (0.00024 - 1.0 sec)", "Glacial (0.707 sec - 48.27 min)"});
+    configSwitch<FixedSwitchQuantity>(SPEED_PARAM, 0.f, 3.f, 1.f, "Stage speed", {"Slow (0.044 - 181 sec)", "Medium (0.0028 - 11.3 sec)", "Fast (0.00024 - 1.0 sec)", "Glacial (0.707 sec - 48.27 min)"});
     configSwitch<FixedSwitchQuantity>(MODE_PARAM, 0.f, 3.f, 0.f, "Mode", {
       "1) TRIG=AD, GATE=ASR | Retrig current level",
       "2) TRIG=AD, GATE=ASR | Retrig 0V",
@@ -170,6 +170,7 @@ struct AD_ASR : VenomModule {
       undersample*=16;
     if (args.frame % undersample)
       return;
+    float adjustedSampleTime = args.sampleTime * undersample;
     // get channel count
     int channels=1;
     for (int i=0; i<INPUTS_LEN; i++){
@@ -177,7 +178,7 @@ struct AD_ASR : VenomModule {
         channels = inputs[i].getChannels();
     }
     // clear dropped channels
-    for (int c=channels+1; c<oldChannels; c++) { // clear dropped channels
+    for (int c=channels; c<oldChannels; c++) { // clear dropped channels
       int s=c/4;
       int i=c%4;
       trigCVState[s][i] = 0.f;
@@ -250,8 +251,8 @@ struct AD_ASR : VenomModule {
       gateCVNewState = ifelse(gateCVVal<0.2f, 0.f, gateCVNewState);
       float_4 gateCVTrig = ifelse(gateCVNewState > gateCVState[s], 1.f, 0.f);
       // compute current stage deltas
-      float_4 riseDelta = args.sampleTime * undersample / clamp(dsp::exp2_taylor5(inputs[RISE_CV_INPUT].getPolyVoltageSimd<float_4>(c)*riseCVAmt + riseParm), minTime, maxTime);
-      float_4 fallDelta = -args.sampleTime * undersample / clamp(dsp::exp2_taylor5(inputs[FALL_CV_INPUT].getPolyVoltageSimd<float_4>(c)*fallCVAmt + fallParm), minTime, maxTime);
+      float_4 riseDelta = adjustedSampleTime / clamp(dsp::exp2_taylor5(inputs[RISE_CV_INPUT].getPolyVoltageSimd<float_4>(c)*riseCVAmt + riseParm), minTime, maxTime);
+      float_4 fallDelta = -adjustedSampleTime / clamp(dsp::exp2_taylor5(inputs[FALL_CV_INPUT].getPolyVoltageSimd<float_4>(c)*fallCVAmt + fallParm), minTime, maxTime);
       float_4 delta{};
       delta = ifelse(stage[s]==1.f, riseDelta, delta);
       delta = ifelse(stage[s]==3.f, fallDelta, delta);
@@ -301,13 +302,13 @@ struct AD_ASR : VenomModule {
           riseTrig[s] = ifelse((newStage==1.f) & (stage[s]!=1.f), 0.001f, riseTrig[s]);
           riseTrig[s] = ifelse(newStage!=1.f, 0.f, riseTrig[s]);
           outputs[RISE_OUTPUT].setVoltageSimd(ifelse(riseTrig[s]>0.f, 10.f, 0.f), c);
-          riseTrig[s] -= args.sampleTime;
+          riseTrig[s] -= adjustedSampleTime;
           break;
         case 2: // Rise end trigger
           riseTrig[s] = ifelse((stage[s]==1.f) & (newStage!=1.f), 0.001f, riseTrig[s]);
           riseTrig[s] = ifelse(newStage==1.f, 0.f, riseTrig[s]);
           outputs[RISE_OUTPUT].setVoltageSimd(ifelse(riseTrig[s]>0.f, 10.f, 0.f), c);
-          riseTrig[s] -= args.sampleTime;
+          riseTrig[s] -= adjustedSampleTime;
           break;
         default: // Rise gate
           outputs[RISE_OUTPUT].setVoltageSimd(ifelse(newStage==1.f, 10.f, 0.f), c);
@@ -318,13 +319,13 @@ struct AD_ASR : VenomModule {
           susTrig[s] = ifelse((newStage==2.f) & (stage[s]!=2.f), 0.001f, susTrig[s]);
           susTrig[s] = ifelse(newStage!=2.f, 0.f, susTrig[s]);
           outputs[SUS_OUTPUT].setVoltageSimd(ifelse(susTrig[s]>0.f, 10.f, 0.f), c);
-          susTrig[s] -= args.sampleTime;
+          susTrig[s] -= adjustedSampleTime;
           break;
         case 2: // Sus end trigger
           susTrig[s] = ifelse((stage[s]==2.f) & (newStage!=2.f), 0.001f, susTrig[s]);
           susTrig[s] = ifelse(newStage==2.f, 0.f, susTrig[s]);
           outputs[SUS_OUTPUT].setVoltageSimd(ifelse(susTrig[s]>0.f, 10.f, 0.f), c);
-          susTrig[s] -= args.sampleTime;
+          susTrig[s] -= adjustedSampleTime;
           break;
         default: // Sus gate
           outputs[SUS_OUTPUT].setVoltageSimd(ifelse(newStage==2.f, 10.f, 0.f), c);
@@ -335,19 +336,19 @@ struct AD_ASR : VenomModule {
           fallTrig[s] = ifelse((newStage==3.f) & (stage[s]!=3.f), 0.001f, fallTrig[s]);
           fallTrig[s] = ifelse(newStage!=3.f, 0.f, fallTrig[s]);
           outputs[FALL_OUTPUT].setVoltageSimd(ifelse(fallTrig[s]>0.f, 10.f, 0.f), c);
-          fallTrig[s] -= args.sampleTime;
+          fallTrig[s] -= adjustedSampleTime;
           break;
         case 2: // Fall end trigger
           fallTrig[s] = ifelse((stage[s]==3.f) & (newStage!=3.f), 0.001f, fallTrig[s]);
           fallTrig[s] = ifelse(newStage==3.f, 0.f, fallTrig[s]);
           outputs[FALL_OUTPUT].setVoltageSimd(ifelse(fallTrig[s]>0.f, 10.f, 0.f), c);
-          fallTrig[s] -= args.sampleTime;
+          fallTrig[s] -= adjustedSampleTime;
           break;
         case 3: // EOC trigger
           fallTrig[s] = ifelse(eocMask, 0.001f, fallTrig[s]);
           fallTrig[s] = ifelse(newStage==3.f, 0.f, fallTrig[s]);
           outputs[FALL_OUTPUT].setVoltageSimd(ifelse(fallTrig[s]>0.f, 10.f, 0.f), c);
-          fallTrig[s] -= args.sampleTime;
+          fallTrig[s] -= adjustedSampleTime;
           break;
         default: // Fall gate
           outputs[FALL_OUTPUT].setVoltageSimd(ifelse(newStage==3.f, 10.f, 0.f), c);

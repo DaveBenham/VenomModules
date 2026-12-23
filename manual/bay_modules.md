@@ -27,14 +27,14 @@ The factory default output port name depends on whether the module has been link
 The factory default is always the current output port name with "normal" appended. The name only appears as hover text.
 
 ### 0 Channel outputs
-Bay Output and Bay Norm have an "Enable 0 Channel output" context menu option. If this option is enabled, then a Bay Output output will have 0 channels if the source Bay Input is not patched or there is no link. A Bay Norm output will have 0 channels if both the source input and the normal input are not patched or if there is no link.
+Bay Output and Bay Norm have an "Enable 0 channel output" context menu option. If this option is enabled, then a Bay Output output will have 0 channels if the source Bay Input is not patched or there is no link. A Bay Norm output will have 0 channels if both the source input and the normal input are not patched.
 
 If the option is not enabled then the output would be constant monophonic 0 volt instead.
 
 Cables with 0 channels act as though there is no patch cable at all, so normalled inputs at the destination input are preserved.
 
 ### VCV Rack Pro within a DAW
-The Bay modules work fine when used with Rack Pro running as a plugin within a DAW. However, Bay Output and Bay Normal can only link to Bay Input sources within the same plugin instance. They cannot link across multiple plugin instances, whether they be in the same or different tracks.
+The Bay modules work fine when used with Rack Pro running as a plugin within a DAW. However, Bay Output and Bay Norm can only link to Bay Input sources within the same plugin instance. They cannot link across multiple plugin instances, whether they be in the same or different tracks.
 
 ### Recommended configuration
 #### Patch Bay Input
@@ -71,11 +71,11 @@ If duplicating, pasting, or importing a linked pair of modules, then the output 
 
 If duplicating, pasting, or importing linked output modules without the sources, then an attempt is made to link the outputs to the original uncopied sources.
 
-A special procedure may be required to properly preserve links when pasting or importing a large selection set with linked Bay modules. The link process is dependent on all modules being created before any of the links are established. Large sets may cause the linking process to span multiple sample frames, which can break the linkage. There is a global "Pause new Bay Modules" context menu option that can be used to guarantee the linking will be successful.
+A special procedure may be required to properly preserve links when pasting or importing a large selection set with linked Bay modules. The link process is dependent on all modules being created before any of the links are established. Large sets may cause the linking process to span multiple sample frames, which can break the linkage. There is a global "Pause new Bay modules" context menu option that can be used to guarantee the linking will be successful.
 
-1. Activate "Pause new Bay Modules" from any Bay module context menu
+1. Activate "Pause new Bay modules" from any Bay module context menu
 2. Paste or import a selection set containing linked Bay modules
-3. De-activate "Pause new Bay Modules" from any Bay module context menu
+3. De-activate "Pause new Bay modules" from any Bay module context menu
 
 It doesn't matter which Bay module is used to enable or disable the pause - all point to the same parameter.
 

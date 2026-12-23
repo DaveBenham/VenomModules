@@ -1,4 +1,4 @@
-Poly Clone replicates each channel from a polyphonic input and merges the result into a single polyphonic output. It is especially useful with the Recurse modules when using polyphonic inputs. Poly Clone provides a convenient way to replicate channels in polyphonnic CV inputs to match the recursion count.
+Poly Clone replicates each channel from a polyphonic input and merges the result into a single polyphonic output. It is especially useful with the Recurse modules when using polyphonic inputs. Poly Clone provides a convenient way to replicate channels in polyphonic CV inputs to match the recursion count.
 
 Up to four auxilliary poly inputs may also be cloned via the [Auxilliary Clone Expander](AuxClone.md).
 
@@ -25,4 +25,4 @@ All of the replicated channels are merged into the single polyphonic output. The
 
 ### Bypass
 
-If Poly Clone is bypassed then the output is constant monophonic 0 volts.
+If Poly Clone is bypassed then the input is passed unchanged to the output.

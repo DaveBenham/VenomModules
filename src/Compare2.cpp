@@ -184,7 +184,7 @@ struct Compare2 : VenomModule {
         size = ifelse(size >= f4_0, fmax(size, 2e-6f), fmin(size, -2e-6f));
         float_4 hi1 = in[SHIFT1_INPUT] + params[SHIFT1_PARAM].getValue() + size/2.f;
         float_4 lo1 = hi1 - size;
-        size = fmax(in[SIZE2_INPUT] + params[SIZE2_PARAM].getValue(), 1e-6f);
+        size = in[SIZE2_INPUT] + params[SIZE2_PARAM].getValue();
         size = ifelse(size >= f4_0, fmax(size, 2e-6f), fmin(size, -2e-6f));
         float_4 hi2 = in[SHIFT2_INPUT] + params[SHIFT2_PARAM].getValue() + size/2.f;
         float_4 lo2 = hi2 - size;

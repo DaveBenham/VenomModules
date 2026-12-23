@@ -29,7 +29,7 @@ This color coded button specifies the range of the detune knob:
 ### POLY input
 Each channel from the polyphonic input is replicated based on the unison count as long as the total replicated channel count does not exceed 16. Input channels that cannot be replicated the full amount are ignored.
 
-The absense of input is treated as monophonic constant 0V.
+The absence of input is treated as monophonic constant 0V.
 
 For each channel appearing at the input, the corresponding LED above glows yellow if the channel could be successfully replicated, and red if it could not be replicated. LEDs beyond the input channel count remain off (black).
 

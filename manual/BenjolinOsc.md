@@ -12,7 +12,7 @@ The oscillators are digital with triangle and pulse outputs. They are intentiona
 
 ### OSC1 (Oscillator 1)
 #### FREQ1 knob
-Sets the base frequency of oscillator one. Fully counterclockwise is roughly 0.03 Hz (30 seconds per cycle). The oscillator cannot be modulated below this minimum frequency. The oscillator remains in LFO territory up through noon at about 15 Hz. A bit above that and it transitions to audio rates, with a maximum fully clockwise frequency of around 7.8 kHz without any modulation. With modulation the oscillator maximum frequency is about 12.5 kHz.
+Sets the base frequency of oscillator one. Fully counterclockwise is roughly 0.024 Hz (42 seconds per cycle). The oscillator cannot be modulated below this minimum frequency. The oscillator remains in LFO territory up through noon at about 15 Hz. A bit above that and it transitions to audio rates, with a maximum fully clockwise frequency of around 7.8 kHz without any modulation. With modulation the oscillator maximum frequency is about 12.5 kHz.
 
 #### RUNG1 (Rungler 1) knob
 Controls how much the rungler signal modulates oscillator 1 frequency. The knob is a bipolar attenuverter ranging from -1 (100% inverted) to 1 (100%), with the default noon value of 0 (no modulation).
@@ -30,7 +30,7 @@ Pulse waveform bipolar output for oscillator one, ranging from -5 to 5 volts.
 
 ### OSC2 (Oscillator 2)
 #### FREQ2 (Oscillator 2 Frequency) knob
-Sets the base frequency of oscillator two. Fully counterclockwise is roughly 0.03 Hz (around 30 seconds per cycle). The oscillator cannot be modulated below this minimum frequency. The oscillator remains in LFO territory up through noon at about 15 Hz. A bit above that and it transitions to audio rates, with a maximum fully clockwise frequency of around 7.8 kHz without any modulation. With modulation the oscillator maximum frequency is about 12.5 kHz.
+Sets the base frequency of oscillator two. Fully counterclockwise is roughly 0.024Hz (around 42 seconds per cycle). The oscillator cannot be modulated below this minimum frequency. The oscillator remains in LFO territory up through noon at about 15 Hz. A bit above that and it transitions to audio rates, with a maximum fully clockwise frequency of around 7.8 kHz without any modulation. With modulation the oscillator maximum frequency is about 12.5 kHz.
 
 #### RUNG2 (Rungler 2) knob
 Controls how much the rungler signal modulates oscillator 2 frequency. The knob is a bipolar attenuverter ranging from -1 (100% inverted) to 1 (100%), with the default noon value of 0 (no modulation).
@@ -48,10 +48,10 @@ Pulse waveform bipolar output for oscillator two, ranging from -5 to 5 volts.
 
 ### OVERSAMPLE switch
 This small color coded switch controls how much oversampling is applied to reduce aliasing artifacts in the outputs.
-- Off (gray)
+- Off (gray - default)
 - x2 (yellow)
 - x4 (green)
-- x8 (light blue - default)
+- x8 (light blue)
 - x16 (dark blue)
 - x32 (purple)
 
@@ -81,7 +81,7 @@ When the Pattern knob is fully counterclockwise, the input is guaranteed to be z
 
 When the Pattern knob is fully clockwise, the input is guaranteed to be 1, the recycled bit is inverted, and a 16 step pattern is established.
 
-At noon there is a roughly 50-50 chance of 0 or 1, so the rungler output is at its most chaotic, typically with no recognizeable pattern.
+At noon there is a roughly 50-50 chance of 0 or 1, so the rungler output is at its most chaotic, typically with no recognizable pattern.
 
 #### CHAOS button and input
 If enabled, the Pattern knob is ignored, and the rungler output is always chaotic. Each press of the button toggles the state of the chaos button. The leading edge of a trigger at the input will also toggle the button state.
@@ -101,7 +101,7 @@ This is the input that triggers the Rungler. It expects a bipolar clock input, w
 
 If oversampling is enabled, then interpolation of square unipolar clock input will have enough "bounce" to reset to a negative state. But square unipolar clocks will not work if oversampling is off. Nor will unipolar sine or triangle waves work regardless of oversampling status. There is a "Unipolar clock input" module context menu option available to work with any unipolar clock input.
 
-The Clock input is normaled to the Oscillator 2 pulse output.
+The Clock input is normalled to the Oscillator 2 pulse output.
 
 
 #### XOR output
@@ -123,7 +123,7 @@ The original release of the Benjolin Oscillator had CV1, CV2, and Clock normalle
 There are context menu options to add [Benjolin Volts Expander](BenjolinVoltsExpander.md) and/or [Benjolin Gates Expander](BenjolinGatesExpander.md) modules that give the user direct access to the underlying Rungler shift register.
 
 ### Patching a Complete Benjolin
-A minimal complete Benjolin can be patched simply by pairing the Benjolin Oscillator with a resonant filter with good ping characteristics. The Venom Multimode Filter works extremely well. Simply patch the PWM output to the filter input, and the Rungler output to the filter cuttoff input.
+A minimal complete Benjolin can be patched simply by pairing the Benjolin Oscillator with a resonant filter with good ping characteristics. The Venom Multimode Filter works extremely well. Simply patch the PWM output to the filter input, and the Rungler output to the filter cutoff input.
 
 A Benjolin should not self oscillate unless given feedback from the filter band pass output. So ideally the cutoff frequency and resonance amount should be constrained so as to prevent self oscillation. Other things to consider are a crossfade module to allow a mix of PWM and external CV (or self patched CV) as input to the filter. Also a mixer would be good to allow a mix of external (or self patched) CV and Rungler input to the Cutoff frequency.
 
