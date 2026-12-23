@@ -4,14 +4,14 @@ The module is also convenient for defining extended chords based on intervals.
 
 ### Interval Unit switch
 This switch controls what unit is used to display and or manually enter intervals.
-- **V/Oct**: 1 V = 1 octave.
+- **Volts**: 1 V = 1 octave.
 - **Cents** (default): 100 cents = one 12 Equal Tempered half step, and 1200 cents = one octave. The scale and/or interval need not have any relationship to 12 ET - the cents unit is just a convenient way to measure an interval.
 - **Ratio**: Interval frequency ratios are unitless, and are defined as the frequency of the high note / frequency of the low note. For example, a perfect fifth may be entered as 3/2, but the ratio will always be displayed relative to 1. So a perfect fifth would be displayed as 1.5:1
 
 ### Equal Divs button
 Controls how intra-note intervals are defined.
 
-If On (default), then intra-note intervals are specified as an integral number of chromatic steps that are defined by an equal division (EDPO) of some larger interval (Pseud-Oct Interval).
+If On (default), then intra-note intervals are specified as an integral number of chromatic steps that are defined by an equal division (EDPO) of some larger pseudo-octave interval (Pseud-Oct Interval).
 
 If the Equal Divs button is off, then the Pseud-Oct Interval and EDPO values are ignored, and intra-note intervals are specified directly as an interval.
 
@@ -44,9 +44,9 @@ The effective scale length is the sum of the knob and input values, rounded and 
 Defines the root note of the repeating scale.
 
 The switch beside the knob defines what unit is used for display and manual entry.
-- **V/Oct**: 1 V = 1 octave, where 0 V represents the note C4
+- **Volts**: 1 V = 1 octave, where 0 V represents the note C4
 - **Cents**: 100 cents = one 12 ET half step, where 0 cents represents the note C4
-- **Freq** (default): Measures the root note frequency in Hz.
+- **Hz** (default): Measures the root note frequency in Hertz.
 
 The knob default is always C4, regardless which unit is used.
 
@@ -82,7 +82,7 @@ The effective count is the sum of the knob and input values, rounded and clamped
 #### Equal Divs OFF
 Each interval is specified directly.
 
-The knob value defaults to 0 (no change in pitch), with a range from 0 to 2 octaves. The unit used for manual entry and display is controled by the Interval Unit switch.
+The knob value defaults to 0 (no change in pitch), with a range from 0 to 2 octaves. The unit used for manual entry and display is controlled by the Interval Unit switch.
 
 The monophonic input is scaled at 1 volt per octave.
 
@@ -142,4 +142,4 @@ This output can also be used as an extended chord rooted at the Scale Root. Simp
 
 ### Bypass
 
-If the module is bypassed then the Trig input is passed unchanged to the Trig output. All other bypassed outputs are monophonic constant 0 volts.
+If the module is bypassed then the TRIG input is passed unchanged to the TRIG output and the IN input is passed unchanged to the OUT output. The P-OCT and SCALE bypassed outputs are constant monophonic 0 volts.

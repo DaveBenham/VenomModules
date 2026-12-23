@@ -30,10 +30,10 @@ See [Anti-aliasing via oversampling](plugin.md#Anti-aliasing-via-oversampling) f
 This represents the radial distance r. Negative r values are accepted.
 
 ### Theta input
-This represents the polar angle theta. It is scaled at 36V/degree, meaning 5V = 180 degrees. Any angle is allowed.
+This represents the polar angle theta. It is scaled at 36&deg;/V, meaning 5V = 180&deg;. Any angle is allowed.
 
 ### Phi input
-This represents the azimuthul angle phi. It is scaled at 36V/degree, meaning 5V = 180 degrees. Any angle is allowed.
+This represents the azimuthul angle phi. It is scaled at 36&deg;/V, meaning 5V = 180&deg;. Any angle is allowed.
 
 ### Scale switch
 Specifies the scale factor used for converting spherical radial distances into cartesian distances.

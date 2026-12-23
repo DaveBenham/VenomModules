@@ -6,7 +6,7 @@ A context menu on the main Mix module determines whether the CV inputs function 
 
 Manual button presses can override the CV inputs - every button press is guaranteed to toggle the mute state.
 
-Mute states can be overriden by Solo expander buttons.
+Mute states can be overridden by Solo expander buttons.
 
 Since Solo and Mute are applied at the same time, they must be adjacent if both expanders are used. It does not matter which appears first.
 

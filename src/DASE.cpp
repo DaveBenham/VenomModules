@@ -92,7 +92,7 @@ struct DASE : VenomModule {
     configSwitch<FixedSwitchQuantity>(DC_PARAM, 0.f, 1.f, 0.f, "DC coupled output", {"Off", "On"});
 
     configParam(RATE_PARAM, -4.f, 4.f, 0.f, "Repeat rate", " BPM", 2.f, 120.f, 0.f);
-    configParam(RATE_CV_PARAM, -1.f, 1.f, 0.f, "Repeate rate CV amount", "%", 0, 100, 0);
+    configParam(RATE_CV_PARAM, -1.f, 1.f, 0.f, "Repeat rate CV amount", "%", 0, 100, 0);
     configInput(RATE_CV_INPUT, "Repeat rate CV");
 
     configParam(DEPTH_PARAM, -1.f, 1.f, 0.f, "Repeat level", "");
@@ -205,7 +205,7 @@ struct DASE : VenomModule {
       }
       float_4 mainIn = inputs[MAIN_INPUT].getPolyVoltageSimd<float_4>(c),
               envOut = 0.f,
-              lvl = lvlParam + inputs[LEVEL_CV_INPUT].getPolyVoltageSimd<float_4>(c) * lvlAmt,
+              lvl = clamp(lvlParam + inputs[LEVEL_CV_INPUT].getPolyVoltageSimd<float_4>(c) * lvlAmt, -1.f, 1.f),
               shape = clamp(respParam + inputs[RESP_CV_INPUT].getPolyVoltageSimd<float_4>(c) * respAmt, -1.f, 1.f) * 0.9f;
       // oversample loop
       for (int o=0; o<oversample; o++) {

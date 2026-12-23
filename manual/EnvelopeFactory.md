@@ -198,7 +198,7 @@ The envelope is still output at the same port as standard mode. However, the for
 This is the audio input after it has been attenuated by the envelope and VCA.
 
 ## *Stage controls*
-The module context menu has a Stages option where you specify the number of stages you want for your envelope.
+The module context menu has a "Stage count" option where you specify the number of stages you want for your envelope.
 
 The two square buttons at the top and the Gate output at the bottom have identical functionality for each stage.
 
@@ -223,7 +223,7 @@ Controls whether the stage length is impacted by the main Gate, and whether the 
 #### GATE output, trigger button, and LED light
 The stage gate output is high at 10V for as long as the stage is active, otherwise it is 0V.
 
-The small unlabeled button above and to the left of the port controls whether the onset of the stage produces a 1 msec trigger at the Gate Trigs output.
+The small unlabeled button above and to the left of the port controls whether the onset of the stage produces a 1 msec trigger at the Stage Trigs output.
 
 The LED light above and to the right of the port glows yellow when the stage is active. When working with polyphony the brightness of the LED is proportional to the percentage of channels that are in that stage.
 
@@ -232,7 +232,7 @@ The functions of the remaining stage knobs and inputs change depending on the ch
 
 ### Move, Rise, and Fall action controls
 ![Move, Rise, Fall stage image](images/EnvelopeFactory_MoveRiseFall.png)  
-Rise and Fall are speciall cases of Move, so all three use the same controls.
+Rise and Fall are special cases of Move, so all three use the same controls.
 
 #### Time knob, CV input and attenuverter
 Specifies the time it takes to complete the Move action. Each positive volt of attenuverted CV doubles the time, and each negative volt halves the time.
@@ -261,12 +261,10 @@ The CV is scaled at 10% per volt, and the attenuverted value is summed with the 
 The envelope instantly jumps to the hold level at the start of the Hold stage, with one exception. If the first envelope stage is a Hold at Level 0, and the envelope is retriggered, and Retrig From 0 is off, then Hold preserves the level at the time of retrigger instead of jumping to 0.
 
 #### Time knob, CV input and attenuverter
-Specifies how long the Hold level is held constant before progressing to the next stage.
+Specifies how long the Hold level is held constant before progressing to the next stage. Each positive volt of attenuverted CV doubles the time specified by the knob, and each negative volt halves the time.
 
-The knob has an exponential scale, which normally would not allow for a length of 0. However, the minimum (fully counter-clockwise) value is interpreted as 0.
-
-Each positive volt of attenuverted CV doubles the time, and each negative volt halves the time. Any effective length <= 0.001 sec is treated as 0.
-
+The knob has an exponential scale, which normally would not allow for a length of 0. However, the minimum (fully counter-clockwise) value is always interpreted as 0, in which case the CV input becomes disabled.
+                
 Note that a length of 0 is not truly zero - instead the stage will last exactly one sample.
 
 ### Sustain action controls

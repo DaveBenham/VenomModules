@@ -6,6 +6,6 @@ Each right input is normaled to the corresponding left input. When in CV mode, e
 
 The number of polyphonic output channels is determined by the maximum polyphonic channel count found across all inputs. The output channel count always matches for the left and right Mix outputs.
 
-When Mix 4 Stereo is bypassed, both the left and right Mix outputs are monophonic constant CV.
+When Mix 4 Stereo is bypassed, both the left and right Mix outputs are constant monophonic 0V.
 
 All other behaviors are the same as for Mix 4.

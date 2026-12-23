@@ -6,13 +6,13 @@ Polyphonic V/Oct channels at the CHORD input are sorted, and the lowest note def
 #### NORSIQ configuration
 The NORSIQ module must be configured properly for the CV from the NORSIQ Chord To Scale module to define the correct scale:
 - The EQUAL DIVS button must be off so that intervals can be defined directly.
-- All 14 Interval knobs must be fully counter-clockwise (0V, 0 cents, or 1:1 ratio)
+- All 13 Interval knobs must be fully counter-clockwise (0V, 0 cents, or 1:1 ratio)
 - The SCALE LENGTH knob must be fully counter-clockwise (1)
 - The SCALE ROOT should be at the default noon position (C4), unless you want to transpose the scale to a different key.
   
-The PSEUD-OCT INTERVAL and EDPO knobs and inputs are ignored. The INTERVAL UNIT, ROOT UNIT, ROUND, and EQUI LIKELY contols may configured as you see fit.
+The PSEUD-OCT INTERVAL and EDPO knobs and inputs are ignored. The INTERVAL UNIT, ROOT UNIT, ROUND, and EQUI LIKELY contols may be configured as you see fit.
 
-The NORSIQ has a "NORSIQ Chord To Scale configuration" factory preset that quickly sets the appropriate configuration with some parameters locked to make sure it works properly.
+The NORSIQ has a "NORSIQ Chord to Scale configuration" factory preset that quickly sets the appropriate configuration with some parameters locked to make sure it works properly.
 
 ### OCTAVE FOLD button
 Controls where the scale repeats
@@ -22,7 +22,7 @@ Controls where the scale repeats
 ### TRIG input
 If patched, then the outputs will not change until a monophonic trigger is received. The trigger is detected by a Schmitt trigger with a high threshold of 2V and low threshold of 0.1V.
 
-If left unpatched, then the outputs are continuosly updated according to the current inputs.
+If left unpatched, then the outputs are continuously updated according to the current inputs.
 
 ### CHORD input
 The polyphonic V/Oct input used to define the scale. If the OCTAVE FOLD is off, then only the first 14 channels are used. If the OCTAVE FOLD is on, then only the first 13 channels are used.

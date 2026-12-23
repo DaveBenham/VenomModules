@@ -17,10 +17,14 @@ There is a [Joranalogue Compare 2 Practical User Guide](https://cdn.shopify.com/
 #### SHIFT 1 and 2 knobs and CV inputs
 Specifies the center of the comparator window. The knob value is summed with the CV input to establish the effective window center.
 
+The knob ranges from -10 V to 10 V and defaults to 0 V.
+
 The Shift 2 CV input is normalled to the Shift 1 CV value.
 
 #### SIZE 1 and 2 knobs and CV inputs
 Specifies the size of the comparator window. The knob value is summed with the CV input to establish the effective window size.
+
+The knob ranges from 0 V to 10 V and defaults to 5 V.
 
 The Size 2 CV input is normalled to the Size 1 CV value.
 

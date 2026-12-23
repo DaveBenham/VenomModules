@@ -3,7 +3,7 @@ An old school octave effect in the style of the Pearl OC-7 and Boss OC-2 analog 
 ### Polyphony
 Unlike the old hardware pedals, this module can work with chords using VCV style polyphony as long as there is only one pitch per polyphonic channel.
 
-The number of output channels is strictly controled by the main IN input.
+The number of output channels is strictly controlled by the main IN input.
 
 Monophonic CV inputs are replicated to match the IN channel count.
 
@@ -48,7 +48,7 @@ The method for producing the -2 octave depends on the current mode.
 - **Square** - The -1 octave passes through a second flip flop and slew is applied. An envelope follower for the input coupled with a VCA controls the -2 octave volume to match the input before applying the mix amount.
 
 ### DRIVE knob and CV input
-Controls the amount of gain applied to the final mix. The large knob establishes the base gain ranging from 0 (off) to 10 (x10). The CV is scaled one for one and inverted and/or attenuated by the small attenuverter knob. The final effective gain is the sum of the scaled CV plus the base knob, clamped to a value between 0 and 10.
+Controls the amount of gain applied to the final mix. The large knob establishes the base gain ranging from 0 (off) to 5 (x5). The CV is scaled one for one and inverted and/or attenuated by the small attenuverter knob. The final effective gain is the sum of the scaled CV plus the base knob, clamped to a value between 0 and 10.
 
 High gain levels result in saturation via the tanh limiter at the output.
 

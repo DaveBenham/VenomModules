@@ -41,7 +41,7 @@ Same values as On except the default is 0 V and the **Custom** value adds a **Cu
 - **Off**
 
 #### Off Color
-Same values as Off except the default is Dim Gray
+Same values as On except the default is Dim Gray
 
 #### Polyphony channels
 Determines the number of channels to output. All channels will be identical. The default is 1 (mono).
@@ -52,7 +52,7 @@ The module context menu includes options that configure all buttons simultaneous
 If all buttons currently share the same value, then the current value is displayed in the menu. If at least one button is different then the current value is empty.
 
 ### Standard Venom Context Menus
-[Venom Themes](plugin.md#Themes), [Custom Names](plugin.md#Custom-Names), and [Parameter Locks and Custom Defaults](plugin.md#Parameter-Locks-and-Custom-Defaults) are available via standard Venom context menus. However, the rename function is modified slightly. Renameing a button will automatically rename the corresponding output port, and vice versa.
+[Venom Themes](plugin.md#Themes), [Custom Names](plugin.md#Custom-Names), and [Parameter Locks and Custom Defaults](plugin.md#Parameter-Locks-and-Custom-Defaults) are available via standard Venom context menus. However, the rename function is modified slightly. Renaming a button will automatically rename the corresponding output port, and vice versa.
 
 ### Bypass
 

@@ -827,7 +827,7 @@ struct VCOUnit : VenomModule {
     }
     if ((val = json_object_get(rootJ, "syncLo"))) {
       syncLo = json_real_value(val);
-      syncHi = syncLo>1.f ? 2.f : syncLo<-1.f ? 0.f : 0.00005f;
+      syncHi = syncLo>0.f ? 2.f : syncLo<-1.f ? 0.f : 0.00005f;
     }
     setWave();
     if ((val = json_object_get(rootJ, "shapeModeParam"))) {

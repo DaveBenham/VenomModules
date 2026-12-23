@@ -62,7 +62,7 @@ All operations other than defer have non-standard definitions so that they work 
 - **NAND**: The output is high if at least one input is low.
 - **NOR**: The output is high only if all inputs are low.
 - **XNOR 1**: The output is high unless exactly one input is high.
-- **XNOR ODD**: The output is high if an even number of outputs are high, or if all inputs are low
+- **XNOR ODD**: The output is high if an even number of inputs are high, or if all inputs are low.
 
 Note that AND, OR, XOR 1, and XOR ODD will all give the same output if there is only one input. A high input will produce a high output, and low input a low output.
 

@@ -89,7 +89,7 @@ To further reduce CPU usage, oversampling may be disabled for individual inputs 
 - yellow indicates the input is being oversampled
 - red indicates the input is not being oversampled
 
-### DPW alias supression
+### DPW alias suppression
 Square and Saw waves have the most high frequency harmonic content that can lead to more aliasing. To further reduce aliasing, VCO Lab uses DPW (Differentiated
 Polynomial Waveforms) when generating saw or pulse waves in audio mode.
 
@@ -130,7 +130,7 @@ The small unlabeled button to the right of the Soft Sync label controls the mode
 - **Gated reverse mode** ***(yellow)*** - A high gate puts the waveform in reverse mode. A low gate puts the waveform in forward mode. The fundamental output frequency follows the syncing signal in the same octave. Asymmetric high vs low gate times gives motion to the timbre. This mode is of limited use if the frequency is below the syncing frequency. A hard sync never changes the direction.
 - **Phase threshold mode** ***(green)*** - Same as a hard sync except the phase is only reset to 0 if the wave has progressed at least 270 degrees since the last hard or soft sync. Sounds the same as hard sync if the pitch is at or above the syncing signal. Generates subharmonics if the pitch is below the syncing signal.
 
-The trigger and gate detection is implemented as a Schmitt trigger that goes high above 2V and goes low below 0.2V. Those thresholds allow for both unipolar and bipolar trigger signals to be used. A module context menu option allows you to change to a 0V high threshold and -2V low threshold, which only works for bipolar inputs, but synchronizes the trigger with the 0 crossing point. There is also an option to use +/- 50uV thresholds, which also only works for bipolar inputs, but is helpful for generating symmetric high vs low gate times.
+The trigger and gate detection is implemented as a Schmitt trigger that goes high above 2V and goes low below 0.2V. Those thresholds allow for both unipolar and bipolar trigger signals to be used. The module "Sync trigger threshold" menu option allows you to change to a 0V high threshold and -2V low threshold, which only works for bipolar inputs, but synchronizes the trigger with the 0 crossing point. There is also an option to use +/- 50uV thresholds, which also only works for bipolar inputs, but is helpful for generating symmetric high vs low gate times.
 
 This port supports oversampling that can be disabled via the port context menu.
 
@@ -142,7 +142,7 @@ This input is for exponential FM CV.
 
 This port supports oversampling that can be disabled via the port context menu.
 
-### Exp FM (Exponential frequency modulationi) Depth input
+### Exp FM (Exponential frequency modulation) Depth input
 This bipolar input can attenuate the Exp FM depth. A value of 10V represents 100%, and -10V inverts the depth at 100%.
 
 This port does not support oversampling.
@@ -172,12 +172,12 @@ When in 0 Hz Carrier mode the input modulates the linear Bias at 2 Hz per volt.
 This port does not support oversampling.
 
 ### Sync (Hard Sync) input
-The Sync input resets the master oscillator phase to 0 upon the leading edge of an incomming trigger.  
+The Sync input resets the master oscillator phase to 0 upon the leading edge of an incoming trigger.  
 If using any of the one shot modes, the Sync is used to trigger the start of a wave cycle.
 
 If synced by an audio signal, the fundamental output frequency follows the frequency of the syncing signal. Hard sync is of limited use if the frequency is lower than the syncing signal because the output is increasingly attenuated as the frequency drops.
 
-The sync trigger detection is implemented as a Schmitt trigger that goes high above 2V and goes low below 0.2V. Those thresholds allow for both unipolar and bipolar trigger signals to be used. A module context menu option allows you to change to a 0V high threshold and -2V low threshold, which only works for bipolar inputs, but synchronizes the trigger with the 0 crossing point. There is also an option to use +/- 50uV thresholds, which also only works for bipolar inputs.
+The sync trigger detection is implemented as a Schmitt trigger that goes high above 2V and goes low below 0.2V. Those thresholds allow for both unipolar and bipolar trigger signals to be used. The module "Sync trigger threshold" context menu option allows you to change to a 0V high threshold and -2V low threshold, which only works for bipolar inputs, but synchronizes the trigger with the 0 crossing point. There is also an option to use +/- 50uV thresholds, which also only works for bipolar inputs.
 
 This port supports oversampling that can be disabled via the port context menu.
 
@@ -256,12 +256,12 @@ Below is a summary of the wave shaping when using the default (yellow) mode for 
 
 #### Mix Shape Modulation button
 The mix also has a color coded Shape Mode button
-- **Sum (No shaping)** (yellow)
-- **Saturate Sum** (orange - default)
+- **Sum (No shaping)** (yellow - default)
+- **Saturate Sum** (orange)
 - **Fold Sum** (purple)
 - **Average (No shaping)** (light blue)
-- **Saturate Average** (green)
-- **Fold Average** (dark blue)
+- **Saturate Average** (dark blue)
+- **Fold Average** (green)
 
 Summed shaping is best for smooth bipolar shape modulation and maximum shaping effect
 

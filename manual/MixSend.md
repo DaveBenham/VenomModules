@@ -4,7 +4,7 @@ Each numbered knob can attenuate the channel to between 0% and 100%, before the 
 
 The Return input(s) are attenuated by the Return knob before being mixed in with the final Mix module mix. The return is mixed in prior to applying the final Level gain at the main Mix module.
 
-Both Send oututs and Return inputs support polyphonic cables.
+Both Send outputs and Return inputs support polyphonic cables.
 
 The Mute button sets the Send output(s) to constant 0V when lit.
 

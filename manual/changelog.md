@@ -3,7 +3,9 @@
 ## 2.17.8 (????-??-??)
 ### Bug Fixes
 - AD/ASR - Fix trigger lengths for Slow and Glacial speeds
-- WinComp 2 + Logic - Fix to allow Size 2 to be negative
+- WinComp 2 + Logic - The effective Size 2 can now be negative, as documented
+- DASE - The effective Input Level is now clamped between 0% and 100%, as documented
+- VCO Lab and VCO Unit - Fix bug introduced in v2.16.2 that caused the sync threshold to be misconfigured during patch load.
 
 ## 2.17.7 (2026-12-18)
 ### Enhancements

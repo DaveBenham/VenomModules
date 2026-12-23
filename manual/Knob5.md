@@ -19,9 +19,9 @@ If **Custom** is chosen, then two menu options are added to set the custom range
 
 #### Quantize
 Determines how knob values are quantized.
-- **Off (continuous)** (default)
-- **Integers (octaves)**
-- **1/12 V (semitones)**
+- **Off (Continuous)** (default)
+- **Integers (Octaves)**
+- **1/12 V (Semitones)**
 - **Custom interval**
 
 If **Custom interval** is chosen, then a **Custom quantize interval** menu option is added to set the custom interval. The interval can be any positive value up to 100. You can enter simple mathematical expressions - all of the keyins that work for setting a knob value also work for the custom interval. If you enter a value less than or equal to zero, then the value will be transformed into 1.
@@ -41,7 +41,7 @@ The module context menu includes options to configure all knobs simultaneously. 
 If all knobs currently share the same value, then the current value is displayed in the menu. If at least one knob is different, then the current value is empty.
 
 ### Standard Venom Context Menus
-[Venom Themes](plugin.md#Themes), [Custom Names](plugin.md#Custom-Names), and [Parameter Locks and Custom Defaults](plugin.md#Parameter-Locks-and-Custom-Defaults) are available via standard Venom context menus. However, the rename function is modified slightly. Renameing a knob will automatically rename the corresponding output port, and vice versa.
+[Venom Themes](plugin.md#Themes), [Custom Names](plugin.md#Custom-Names), and [Parameter Locks and Custom Defaults](plugin.md#Parameter-Locks-and-Custom-Defaults) are available via standard Venom context menus. However, the rename function is modified slightly. Renaming a knob will automatically rename the corresponding output port, and vice versa.
 
 ### Bypass
 

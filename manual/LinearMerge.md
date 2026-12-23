@@ -16,7 +16,7 @@ The bottom square button controls how the output CV value is selected from among
 - **Avg (Average)** - The output CV is the average of all eligible CV inputs.
 - **Sum** - The output CV is the sum of all eligible CV inputs.
 
-Additional CV channels may be added by placing one or more [Linear Merge Expander](LinearMergeExpander.md) modules to the right of Linear Merge. There is an "Add CV expander" context menu option available. There is no limit to the number of expanders that can be added.
+Additional CV channels may be added by placing one or more [Linear Merge Expander](LinearMergeExpander.md) modules to the right of Linear Merge. There is an "Add CV Expander" context menu option available. There is no limit to the number of expanders that can be added.
 
 [Venom Themes](plugin.md#Themes), [Custom Names](plugin.md#Custom-Names), and [Parameter Locks and Custom Defaults](plugin.md#Parameter-Locks-and-Custom-Defaults) are available via standard Venom context menus.
 

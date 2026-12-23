@@ -19,7 +19,7 @@ Note that this section is labeled assuming that the phasor is going in a forward
 #### Width
 Establishes the overall width of each channel's envelope, expressed as the number of channel slots to occupy. A value of 1 results in continuous sound, but without any overlap of channels. Less than 1 results in moments of silence between channels. Values greater than 1 result in channels overlapping. If the value matches the number of input channels, then each channel will play throughout the entire phasor cycle, but each channel envelope will still have a different phase.
 
-The CV is scaled to 1 channel slot per 0.5V.
+The CV is scaled to 1 channel slot per 1V.
 
 The net sum is clamped to a value between 0.0625 to 16. If the value exceeds the number of channels then it is internally truncated to match the channel count.
 
@@ -30,7 +30,7 @@ Specifies what percentage of the channel envelope is held at full volume, expres
 
 A value of 100% yields a square wave, regardless what the Skew, Rise, and Fall values are. A value of 0% yields something between a saw and a symmetric triangle. Intermediate values yield some form of trapezoid.
 
-The CV is scaled at 10% per volt.
+The CV is scaled at 20% per volt.
 
 The net sum is clamped to a value between 0% and 100%.
 
@@ -45,7 +45,7 @@ A value of 100% yields a saw wave ramp up with a sloped rise, and immediate fall
 
 Again, the concept of rise and fall assumes the phasor is moving in a forward direction.
 
-The CV is scaled at 10% per volt.
+The CV is scaled at 20% per volt.
 
 The net sum is clamped to a value between 0% and 100%.
 
@@ -54,7 +54,7 @@ The default value is 50%.
 #### Rise and Fall shapes
 Specifies the amount of curve applied to the rise and fall ramps using J curves. The values range between -100% and 100%, with 0% being linear. Negative values are similar to exponential, and positive logarithmic, though the math is different.
 
-Both CV inputs are scaled at 10% per volt.
+Both CV inputs are scaled at 20% per volt.
 
 The net sums are clamped to a value between -100% and 100%
 
@@ -99,7 +99,7 @@ There are four possible values
 
 CV values are rounded to the closest valid value.
 
-If the direction is Off then by default the internal phasor is reset to 0. The module has a context menu option to disable the "Reset if direction off" so that you can freeze the internal phasor at its current position and then later pick up where you left off.
+If the direction is Off then by default the internal phasor is reset to 0. The module has a context menu option to disable the "Reset on direction turning off" so that you can freeze the internal phasor at its current position and then later pick up where you left off.
 
 #### Chan (Channel count) knob and monophonic input
 
@@ -119,7 +119,7 @@ CV is scaled at 0.5V per channel, and values are rounded to the nearest valid mu
 
 Controls which input channel represents phase 0. It can be any value between 1 and 16.
 
-Patched CV input actually set the value of the knob, so any CV is effectively disabled if the knob is locked.
+Patched CV input actually sets the value of the knob, so any CV is effectively disabled if the knob is locked.
 
 CV is scaled at 0.5V per channel, with 0.5 representing 1. Values are rounded to the nearest valid multiple of 0.5.
 
@@ -127,14 +127,14 @@ CV is scaled at 0.5V per channel, with 0.5 representing 1. Values are rounded to
 
 The phasor input is summed with the internal LFO phasor to establish the effective phasor that controls the fade. Bipolar signals can be used. A value of 0 represents phase 0, and the phase increases linearly as the voltage increases until a value of 10V loops back to phase 0. The phase is cyclical, so values above 10V or below 0V effectively wrap around.
 
-#### Phasor input slew rate button (unlabled)
+#### Phasor input slew rate button (unlabeled)
 A small color coded button below and to the right of the Phasor input controls slew that can be applied to the phasor input before it is summed with the internal LFO. Slew can be helpful for reducing audio pops created by sudden changes within the incoming phasor signal.
 - **Off** (gray - default)
 - **3 msec/V** (yellow)
 - **6 msec/V** (orange)
 - **10 msec/V** (purple)
 
-#### Reset monphonic input
+#### Reset monophonic input
 
 The rising edge of a trigger at this input instantly resets the internal LFO phasor back to phase 0.
 

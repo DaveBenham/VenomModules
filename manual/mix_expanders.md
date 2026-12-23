@@ -42,10 +42,10 @@ Controls how left and right channels are attenuated/amplified as a mono input is
  * **+4.5 dB side (compromise: side overpowered)**  
    When panning left, the left channel is amplified until it reaches +4.5 dB when panned hard left. The right channel is similarly amplified when panning right. Mono signals sound slightly louder when panned left or right compared to center.
  * **+6 dB side (linear: side overpowered)**  
-   When panning left or right, one side is amplifed and the other attenuated in equal amounts, such that the net gain is always 1. Mono signals sound louder when panned left or right compared to center.
+   When panning left or right, one side is amplified and the other attenuated in equal amounts, such that the net gain is always 1. Mono signals sound louder when panned left or right compared to center.
  * **-1.5 dB center (compromise: center overpowered)**  
    Same as +1.5 dB side except the center is attenuated rather than amplify the side.
- * **-3 dB center (equeal power)**  
+ * **-3 dB center (equal power)**  
    Same as +3 dB side except the center is attenuated rather than amplify the side.
  * **-4.5 dB center (compromise: side overpowered)**  
    Same as +4.5 dB side except the center is attenuated rather than amplify the side.

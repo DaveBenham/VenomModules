@@ -1,4 +1,4 @@
-Use your mouse as a controller, without having to point at any specific module. Activate the Mouse Pad output by pressing and holding some combination of Shift, Ctrl, and/or Alt (Option on Mac). A 10V gate is generated while active, and there are two indpendent CV outputs that track the mouse movement. The horizontal axis controls the X output, and vertical the Y.
+Use your mouse as a controller, without having to point at any specific module. Activate the Mouse Pad output by pressing and holding some combination of Shift, Ctrl, and/or Alt (Option on Mac). A 10V gate is generated while active, and there are two independent CV outputs that track the mouse movement. The horizontal axis controls the X output, and vertical the Y.
 
 ### Activate section
 
@@ -12,7 +12,7 @@ Both X and Y have 4 controls to configure the output.
 
 The Scale knobs amplify, attenuate and/or invert the mouse sensitivity. At 1 both the X and Y have a 10V range.
 
-The Origin knobs determine what part of the VCV Rack window corresponds to 0V for X and Y. Values of 0%, 0% correspond to the lower left corner of the window. Values of 100%, 100% correspond to the the upper right corner. So a value of 50%, 50% corresponds to the center of the window.
+The Origin knobs determine what part of the VCV Rack window corresponds to 0V for X and Y. Values of 0%, 0% correspond to the lower left corner of the window. Values of 100%, 100% correspond to the upper right corner. So a value of 50%, 50% corresponds to the center of the window.
 
 The Absolute buttons control whether the output is absolute, or relative to the mouse position at the moment of activation. If enabled then the Origin knobs establish the origin. If not enabled then the Origin knobs are ignored.
 
