@@ -111,7 +111,6 @@ Looping envelopes can behave like a V/Oct LFO if the V/Oct control voltage is pa
   - Leading edge of a TRIG initiates an AD envelope.
   - The envelope first rises to 10V
     - A new envelope can be retriggered from 0 during the Rise stage
-    - The AD envelope can actually sustain 10V if a high GATE is received after the AD has been triggered.
   - The Fall stage falls back to 0V
     - A new envelope may be retriggered from 0V during the Fall stage
 - ASR Envelope
