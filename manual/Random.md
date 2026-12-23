@@ -23,7 +23,7 @@ Polyphonic inputs with fewer channels use constant 0V for the missing channels.
 ### Oversampling
 Normally aliasing is not an issue when sampling at LFO rates, or when generating random CV at any rate. So by default Venom Random does not use oversampling. But if sampling regular waveforms at audio rates then aliasing can dramatically degrade the quality of the sampled output. An "Oversample" context menu option is available where you can select oversample rates of 2x, 4x, 8x, 16x, or 32x. This allows for clean audio outputs, even if sampling at high audio rates. Only the internal clock is oversampled, and the Trig and Data inputs are up-sampled to the oversample rate. The other inputs are ***not*** up-sampled. All of the outputs are bandlimited before being down-sampled to the native sample rate.
 
-Oversampling is CPU intensive, so you should use the minimum oversample rate that gives good results. Typically oversample rates of 2x, 4x, or 8x are adequate. See [Anti-aliasing via oversampling](https://github.com/DaveBenham/VenomModules/blob/mainplugin.md#Anti-aliasing-via-oversampling) for more information.
+Oversampling is CPU intensive, so you should use the minimum oversample rate that gives good results. Typically oversample rates of 2x, 4x, or 8x are adequate. See [Anti-aliasing via oversampling](plugin.md#Anti-aliasing-via-oversampling) for more information.
 
 ### RATE control
 Controls the rate of the internal clock that drives the sample and hold functionality.
@@ -39,7 +39,7 @@ If using the internal clock and the Rate CV is either monophonic or unpatched, t
 ### PROB (Probability) control
 Controls the probability that a clock trigger will trigger the sample and hold.
 
-The Rate slider ranges from 0% to 100%, with the default at 100%. The slider LED flashes yellow each time the sample and hold is triggered. The LED intensity is proportional to the percentage of polyphonic channels that are firing at that time.
+The Probability slider ranges from 0% to 100%, with the default at 100%. The slider LED flashes yellow each time the sample and hold is triggered. The LED intensity is proportional to the percentage of polyphonic channels that are firing at that time.
 
 The Probability CV is additive with the slider value, and is scaled at 10% per volt. The attenuverter attenuates and/or inverts the CV before summing with the slider value.
 

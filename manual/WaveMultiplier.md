@@ -67,7 +67,7 @@ Allows modulation of the shift threshold via CV. Each input is normalled to the 
 
 #### Shift Threshold CV amount knobs 1-4
 
-Attenuates and/or inverts the threshold CV.
+Attenuates the threshold CV.
 
 #### Shift Threshold knobs 1-4
 
@@ -109,19 +109,19 @@ Attenuates and/or inverts the level CV
 
 #### Output Level knob
 
-Sets the base level amount (bias) between 0 and 100%. The base level is summed with the attenuated CV to establish the final output level.
+Sets the base level amount (bias) between 0 and 100%, with the default at 25%. The base level is summed with the attenuated CV to establish the final output level.
 
 ### OUT (shifted wave mix) output
 
-The final output consisting of the mix of unmuted shifted waves and the unumuted input wave, attenuated by the Output Level.
+The final output consisting of the mix of unmuted shifted waves and the unmuted input wave, attenuated by the Output Level.
 
 ### DC Block button
 
-If enabled, then DC offset will be removed from the Pulse, Shifted Wave, and Out outputs
+If enabled, then DC offset will be removed from the Pulse, Shifted Wave, and Out outputs. The DC Block defaults to ON.
 
 ### Over (oversample) button
 
-Wave shifting and or audio rate level modulation can introduce undesireable inharmonic digital aliasing artifacts. Activating oversampling can mitigate those effects to yield a cleaner, more musical result.
+Wave shifting and or audio rate level modulation can introduce undesirable inharmonic digital aliasing artifacts. Activating oversampling can mitigate those effects to yield a cleaner, more musical result. The oversampling defaults to x4.
 
 See [Anti-aliasing via oversampling](plugin.md#Anti-aliasing-via-oversampling) for more information.
 
@@ -131,7 +131,7 @@ Wave Multiplier is fully polyphonic. In general, the number of output channels i
 
 Inputs that match the output polyphony behave as expected. Monophonic inputs are replicated to match the output polyphony count. Polyphonic inputs with fewer channels get constant 0V for any missing channels.
 
-The LFOs are special. If the Master LFO V/Oct input is monophonic (or unpatched), then the LFO outputs are monophonic, regardless wether there are any polyphonic inputs elsewhere. But if the V/Oct is polyphonic, then the LFO output channel count matches the channel count for the rest of the module, and missing LFO V/Oct channels are treated as constant 0V.
+The LFOs are special. If the Master LFO V/Oct input is monophonic (or unpatched), then the LFO outputs are monophonic, regardless whether there are any polyphonic inputs elsewhere. But if the V/Oct is polyphonic, then the LFO output channel count matches the channel count for the rest of the module, and missing LFO V/Oct channels are treated as constant 0V.
 
 ### Standard Venom Context Menus
 [Venom Themes](plugin.md#Themes), [Custom Names](plugin.md#Custom-Names), and [Parameter Locks and Custom Defaults](plugin.md#Parameter-Locks-and-Custom-Defaults) are available via standard Venom context menus.

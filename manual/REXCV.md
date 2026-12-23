@@ -1,6 +1,6 @@
 Adds three channels of stepped CV output for each division of the parent [Rhythm Explorer](RhythmExplorer.md). All three channels for a division are updated each time the division fires, and the randomly generated CV repeats in a pattern the same way as the Rhythm Explorer division gates. The Rhythm Explorer module supports one expander on either side, so each division can have as many as 6 channels of CV.
 
-### Unlabled direction button
+### Unlabeled direction button
 Determines which direction the expander looks for the parent Rhythm Explorer
 - **Left** ***(yellow, default)***
 - **Right** ***(orange)***
@@ -16,7 +16,7 @@ Specifies the minimum voltage for the channel output. The value ranges from -10 
 ### RNDn (Random for channel n) input
 Normally each channel will sample output voltages from the Rhythm Explorer internal random number generator. This is true even if the Rhythm Explorer RAND input has been patched.
 
-The RNDn input lets you override the random number generator with your own voltage values. The input should have 8 polyphonic varying voltage channels so each division has its own voltage to choose from. If the input is monophonic than all divisions will be sampling from the same value. If the input is polyphonic with fewer than 8 channels than constant 0V will be used for all missing channels.
+The RNDn input lets you override the random number generator with your own voltage values. The input should have 8 polyphonic varying voltage channels so each division has its own voltage to choose from. If the input is monophonic then all divisions will be sampling from the same value. If the input is polyphonic with fewer than 8 channels then constant 0V will be used for all missing channels.
 
 Typically the source is a polyphonic oscillator with its reset or hard sync input patched to the Rhythm Explorer Phrase Start output so that the oscillator provides repeatable patterns. Ideally each channel of the oscillator should be running at a different rate so each division gets a different voltage.
 

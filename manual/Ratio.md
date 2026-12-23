@@ -9,7 +9,7 @@ The upper section controls the ratio numerator.
 
 The medium knob at the top sets the base value, ranging from 1 to 128, with the default of 1.
 
-The CV input is scaled at 1 per every 0.1V, and can be attenuated and/or inverted by the small attenuverter.
+The CV input is scaled at 1 per every 0.1V, and is attenuated and/or inverted by the small attenuverter before being summed with the knob base value.
 
 The small QUANT knob quantizes the CV to multiples of 1, 2, 3, 4, 5, 6, 7, or 8, with the default value at 1.
 
@@ -20,11 +20,14 @@ The lower section controls the ratio denominator.
 
 The medium knob at the top sets the base value, ranging from 1 to 128, with the default of 1.
 
-The CV input is scaled at 1 per every 0.1V, and can be attenuated and/or inverted by the small attenuverter.
+The CV input is scaled at 1 per every 0.1V, and is attenuated and/or inverted by the small attenuverter before being summed with the knob base value.
 
 The small QUANT knob quantizes the CV to multiples of 1, 2, 3, 4, 5, 6, 7, or 8, with the default value at 1.
 
 The LED numeric display shows the effective denominator after CV is applied. The maximum effective denominator is 199.
+
+### Monitor channel menu option
+The "Monitor channel" context menu option specifies which polyphonic channel to monitor in the numerator and denominator LED displays. It defaults to channel 1.
 
 ### ROOT input
 The Root CV is added to the ratio value to obtain the final V/Oct value. The Root is normalled to 0V.

@@ -246,7 +246,7 @@ struct RhythmExplorer : VenomModule {
       else
         configSwitch<FixedSwitchQuantity>(MODE_CHANNEL_PARAM + si, 0, 5, 0, "Mode " + si_s, CHANNEL_MODE_LABELS);
     }
-    configSwitch<FixedSwitchQuantity>(POLAR_PARAM, 0, 1, 0, "Density Polarity", {"Uniploar", "Bipolar"});
+    configSwitch<FixedSwitchQuantity>(POLAR_PARAM, 0, 1, 0, "Density Polarity", {"Unipolar", "Bipolar"});
     configSwitch<GlobalModeQuantity>(MODE_POLY_PARAM, 0, 2 , 0, "Global Mode", POLY_MODE_LABELS);
     configSwitch(MUTE_POLY_PARAM, 0.f, 1.f, 0.f, "Global Mute", {"Unmuted", "Muted"});
     configInput(MODE_POLY_INPUT, "Global Mode CV poly");
@@ -521,7 +521,7 @@ struct RhythmExplorer : VenomModule {
     // Mutes - fully handled,  Modes - handled for button label display only, LOCK may prevent true display
     for (int i=0; i<SLIDER_COUNT; i++) {
       if(i>0 && inputs[MODE_CHANNEL_INPUT + i].isConnected())
-        params[MODE_CHANNEL_PARAM + i].setValue(rack::math::clamp(static_cast<int>(inputs[MODE_CHANNEL_INPUT + i].getVoltage()), 0, 3));
+        params[MODE_CHANNEL_PARAM + i].setValue(rack::math::clamp(static_cast<int>(inputs[MODE_CHANNEL_INPUT + i].getVoltage()), 0, 5));
       if (ppqn==0 && static_cast<int>(params[RATE_PARAM + i].getValue())==14)
         params[MUTE_CHANNEL_PARAM + i].setValue(1);
       lights[MUTE_CHANNEL_LIGHT + i].setBrightness(params[MUTE_CHANNEL_PARAM + i].getValue()>0.f ? 1.f : LIGHT_OFF);

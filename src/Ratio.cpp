@@ -66,8 +66,8 @@ struct Ratio : VenomModule {
           denQuant = params[DEN_QUANT_PARAM].getValue();
 
     for (int s=0, c=0; c<channels; s++, c+=4) {
-      float_4 num = clamp(numParam + round(inputs[NUM_CV_INPUT].getPolyVoltageSimd<float_4>(c) * numAmt * 10.f / numQuant + 0.5f) * numQuant, 1.f, 199.f),
-              den = clamp(denParam + round(inputs[DEN_CV_INPUT].getPolyVoltageSimd<float_4>(c) * denAmt * 10.f / denQuant + 0.5f) * denQuant, 1.f, 199.f);
+      float_4 num = clamp(numParam + round(inputs[NUM_CV_INPUT].getPolyVoltageSimd<float_4>(c) * numAmt * 10.f / numQuant) * numQuant, 1.f, 199.f),
+              den = clamp(denParam + round(inputs[DEN_CV_INPUT].getPolyVoltageSimd<float_4>(c) * denAmt * 10.f / denQuant) * denQuant, 1.f, 199.f);
       if (s == monitor / 4) {
         numVal = num[monitor % 4];
         denVal = den[monitor % 4];

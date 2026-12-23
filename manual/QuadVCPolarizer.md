@@ -25,7 +25,7 @@ Monophonic input is automatically replicated to match the output channel count.
 Polyphonic inputs with fewer channels assume constant 0V for any missing channels.
 
 ### O (Oversample) button
-Sets the level of oversamping to apply to all inputs and outputs. Oversampling can be useful for controlling aliasing that would otherwise be introduced by ring modulation and/or clipping.
+Sets the level of oversampling to apply to all inputs and outputs. Oversampling can be useful for controlling aliasing that would otherwise be introduced by ring modulation and/or clipping.
 - **Off** (dark gray, default)
 - **x2** (yellow)
 - **x4** (green)
@@ -46,14 +46,14 @@ Sets the input voltage if the port is not patched
 Determines the type of CV input that is accepted, where unity is 5V or 10V. The unipolar mode effectively creates more typical 2 quadrant VCAs instead of the default 4 quadrant VCAs (ring modulators)
 - **Unipolar clamped** (green) = 0V to unity
 - **Bipolar clamped** (orange) = -unity to unity
-- **Bipolar unlimited** (purple, default)
+- **Bipolar unbounded** (purple, default)
 
 ### U (Unity) button
 Determines the CV voltage that represents 100%
 - **5V** (yellow, default)
 - **10V** (light blue)
 
-### C (Clippping) button
+### C (Clipping) button
 Optional clipping applied to the output
 - **Off** (dark gray, default)
 - **Hard +/- 10V** (white)

@@ -43,7 +43,7 @@ The effective Count value is listed in the module context menu as an "Effective 
 ### SORT square switch
 Controls when and how channels will be sorted
 - **Off** ***(default)*** - the channel orders are preserved throughout the entire process
-- **IN &uarr;** ***(Input ascending)** - the input channels are sorted by voltage ascending, prior to the stage 1 selection
+- **IN &uarr;** ***(Input ascending)*** - the input channels are sorted by voltage ascending, prior to the stage 1 selection
 - **IN &darr;** ***(Input descending)*** - the input channels are sorted by voltage descending, prior to the stage 1 selection
 - **SEL &uarr;** ***(Selection ascending)*** - the stage 1 selection result is sorted by voltage ascending, prior to performing the stage 2 selection
 - **SEL &darr;** ***(Selection descending)*** - the stage 1 selection result is sorted by voltage descending, prior to performing the stage 2 selection

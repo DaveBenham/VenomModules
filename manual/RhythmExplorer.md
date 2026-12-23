@@ -36,7 +36,7 @@ The run state is preserved across sessions, and stored with each patch and prese
 ### RESET
 
 Pressing the RESET button or sending a CV trigger to the RESET input arms the sequencer to perform a reset and restart the phrase pattern from the beginning. The RESET button will glow brightly while in an armed state. By default the reset action will wait until the leading edge of the next clock pulse. For typical tempos, a 24 PPQN clock is fast enough that the reset is perceived as nearly instantaneous. The module context menu has a Reset Timing option where you can specify a different value for when the reset is applied:
-- Clock
+- Input clock pulse
 - Bar
 - 1/2
 - 1/4
@@ -78,7 +78,7 @@ Note that the internal RNG will never generate a 0V seed value.
 
 ### RAND
 
-Normally the patterns are established by an internal RNG that has been seeded with the sampled seed value. Alternatively, any unipolar varying CV betweem 0V and 10V can be patched into the RAND input to override the internal RNG. Each division will sample the RAND signal at the appropriate time to establish the next "random" value to compare against the division slider threshold. Note that the seed value has no effect when using an external RAND source.
+Normally the patterns are established by an internal RNG that has been seeded with the sampled seed value. Alternatively, any unipolar varying CV between 0V and 10V can be patched into the RAND input to override the internal RNG. Each division will sample the RAND signal at the appropriate time to establish the next "random" value to compare against the division slider threshold. Note that the seed value has no effect when using an external RAND source.
 
 If the RAND input is monophonic, then all divisions will sample the same RAND input. But if you provide a polyphonic input with 8 channels, then each division will get its own "random" input. Note that if you patch a polyphonic input with fewer than 8 channels, then the missing channels will get constant 0V.
 
@@ -98,7 +98,7 @@ The phrase start pulse is also sent to channel 9, and the bar start pulse to cha
 
 ### 8 Division Matrix
 
-There is a matrix with 8 columns, each column representing a single division. Each division column consists of a mixture of controls, inputs, and outputs arrayed vertically. The behaviour of each control/input/output is the same for each division.
+There is a matrix with 8 columns, each column representing a single division. Each division column consists of a mixture of controls, inputs, and outputs arrayed vertically. The behavior of each control/input/output is the same for each division.
 
 #### DIVISION Button
 
@@ -142,7 +142,7 @@ The table below lists the divisions with special requirements for regular interv
 #### DENSITY Slider
 Each slider specifies a threshold at which any given division beat is likely to issue a high gate. Typically the values are unipolar ranging from 0 to 100%. Each density can be modulated by the division density CV input, and/or the Global density CV input.
 
-The density slider knob blinks bright yellow each time the beat fires for that division. Note that the mode logic used for OR, XOR ODD, and XOR 1 outputs can be different then what is used for the individual division outputs, so the blinking sliders may not match the OR, XOR ODD, or XOR 1 outputs.
+The density slider knob blinks bright yellow each time the beat fires for that division. Note that the mode logic used for OR, XOR ODD, and XOR 1 outputs can be different than what is used for the individual division outputs, so the blinking sliders may not match the OR, XOR ODD, or XOR 1 outputs.
 
 #### MODE Button
 The mode can influence whether a given beat will fire. Pressing the square button cycles through the available values, and right clicking provides a menu to directly select any one value.
@@ -175,7 +175,7 @@ The mode values are as follows:
 - 4V = ALL - RESET
 - 5V = ALL - NEW
 
-The CV value is rounded to the nearest integer, and clamped to be within the valid range.
+The CV value is truncated to an integer, and clamped to be within the valid range.
 
 #### CLOCK output
 
@@ -209,7 +209,7 @@ The global mode has the same values as the division mode, except there are no --
 
 The global mode serves two purposes:
 - It defines the mode used to compute the OR, XOR ODD, and XOR 1 outputs.
-- If a given division has its mode set to --- (Gobal Default), then the global value also defines the mode for that division.
+- If a given division has its mode set to --- (Global Default), then the global value also defines the mode for that division.
 
 #### GLOBAL MUTE Button
 The global mute button mutes all the division gate outputs, as well as the OR, XOR ODD, and XOR 1 outputs. Each press toggles between muting and unmuting the outputs.
@@ -218,7 +218,7 @@ The global mute button mutes all the division gate outputs, as well as the OR, X
 The global density CV can modulate the density for all divisions. If the input is monophonic, then the value is applied to all divisions. If the input is polyphonic, then each channel is directed to the appropriate division. The global CV can be bipolar, with each volt representing 10%. The global CV value is summed with the division density slider value and then clamped to a valid range before any division CV is applied.
 
 #### GLOBAL MODE CV
-The global mode CV overides the global button mode value. If monophonic, then it is applied to all divisions. If polyphonic then each channel is directed to the appropriate division mode. The only way to have different modes for divisions used in the OR output is via the GLOBAL MODE CV. Note that channel 1 is for the first (left most) division, even though the 1st division does not have mode CV input - it simply ignores any value there.
+The global mode CV overrides the global button mode value. If monophonic, then it is applied to all divisions. If polyphonic then each channel is directed to the appropriate division mode. The only way to have different modes for divisions used in the OR output is via the GLOBAL MODE CV. Note that channel 1 is for the first (left most) division, even though the 1st division does not have mode CV input - it simply ignores any value there.
 
 The voltage values are the same as for the Division Mode CV input, except the value is capped at 2V.
 
@@ -246,7 +246,7 @@ But when in bipolar mode, the slider and global sum is clamped to a range of -10
 The density Init button will reset all division density sliders to 0%
 
 ### LOCK button
-The Lock button will lock the division values, division and global modes, and the density polarity to their current values so as to prevent inadvertant changes while manipulating the density sliders during a performance.
+The Lock button will lock the division values, division and global modes, and the density polarity to their current values so as to prevent inadvertent changes while manipulating the density sliders during a performance.
 
 ### OR, XOR ODD, and XOR 1 summed outputs
 
@@ -264,7 +264,7 @@ These outputs are normally monophonic, combining the beats of all 8 divisions. B
 
 ### Factory Preset
 
-There is a Vermona randomRHYTHM preset available that configures the Rhythm Explorer to make it easy to get a flavor of what it would be like to actually use the Vermona hardware. The Phrase is set to 1 and Bar to 4, like the Vermona 4/4 time. It configures the divisions as 1/4, 1/8, 1/16, 1/4T, 1/4, 1/8, 1/16, 1/4T. All divisions are assigned mode ALL except division 5 is assigned ALL - NEW. It also sets the Global Mode to Offset so the OR output will behave like the Vermona. In this way there are effectively two rhythm generators configured like the Vermona, exept they both share a common clock, dice, and reset. The OR output is polyphonic - an external split module is needed to separate the OR output into separate outputs for each rhythm generator. 
+There is a Vermona randomRHYTHM preset available that configures the Rhythm Explorer to make it easy to get a flavor of what it would be like to actually use the Vermona hardware. The Phrase is set to 1 and Bar to 4, like the Vermona 4/4 time. It configures the divisions as 1/4, 1/8, 1/16, 1/4T, 1/4, 1/8, 1/16, 1/4T. All divisions are assigned mode ALL except division 5 is assigned ALL - NEW. It also sets the Global Mode to Offbeat so the OR output will behave like the Vermona. In this way there are effectively two rhythm generators configured like the Vermona, except they both share a common clock, dice, and reset. The OR output is polyphonic - an external split module is needed to separate the OR output into separate outputs for each rhythm generator. 
 
 ### Context menu options
 

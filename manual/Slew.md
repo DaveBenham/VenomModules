@@ -43,7 +43,7 @@ The time knobs are scaled exponentially, and have two different scales depending
 With both Rise and Fall set to the default value of 250 msec, Slew will convert a 2 Hz 10V peak to peak square wave into a 10V peak to peak triangle wave.
 
 #### Fast (audio rate)
-- Minimum (counterclockwise) - 0.060223 msec
+- Minimum (counterclockwise) - 0.059722 msec
 - Noon (default) - 1.9111 msec
 - Maximum (clockwise) - 61.155 msec
 

@@ -41,7 +41,7 @@ A glowing red light in the lower right corner indicates the output has the inver
 - **A<B** = This gate is high if A is less than B +/- TOL. Computed as A < B - |TOL|
 - **A>B** = This gate is high if A is greater than B +/- TOL. Computed as A > B + |TOL|
 
-Each gate output has a small light in the lower right corner that glows yellow when the gate is high and the ouput is monophonic.
+Each gate output has a small light in the lower right corner that glows yellow when the gate is high and the output is monophonic.
 The light glows blue if the output is polyphonic and at least one channel is high.
 
 The gate high and low values are 0V and 10V by default. The module context menu includes an option to specify any of the following alternate values
@@ -65,7 +65,7 @@ The slope detection works well with LFO inputs. But with audio inputs anti-alias
 ### Oversampling
 By default WINCOMP is configured to output CV values, without any anti-aliasing. But if producing audio output, then the output may have unacceptable aliasing artifacts. The context menu has an option to enable oversampling to greatly reduce aliasing in audio outputs. The oversampling applies to all the outputs, including gate outputs.
 
-Oversampling uses significant CPU, so there are multiple options to choose from: x2, x4, x8, and x16. The higher the oversample rate, the better the result, but more CPU is used.
+Oversampling uses significant CPU, so there are multiple options to choose from: x2, x4, x8, x16, and x32. The higher the oversample rate, the better the result, but more CPU is used.
 
 There is also a context menu option to select the quality of the filters used for oversampling.
 

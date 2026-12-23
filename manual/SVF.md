@@ -4,7 +4,7 @@ The filter is highly resonant, yet will not self oscillate unless feedback is ap
 
 There is also a Spread option to apply different cutoff frequencies to the left and right inputs. Because the right input is normalled to the left, and there is an option to subtract the right output from the left, the filter can function similarly to the Rob Hordijk Twin Peaks filter.
 
-Every parameter has a primary labeled knob to set the base value, plus an unlabeled CV input with asscociated attenuverter. The Cutoff parameter has an additional V/Oct CV input. CV input is always summed with the parent base knob value.
+Every parameter has a primary labeled knob to set the base value, plus an unlabeled CV input with associated attenuverter. The Cutoff parameter has an additional V/Oct CV input. CV input is always summed with the parent base knob value.
 
 Some parameters have one or two small buttons beside the label to configure additional aspects of the parameter.
 
@@ -52,7 +52,7 @@ VCV Sample Rate | Audio Range Cutoff Limit | LFO Range Cutoff Limit
 
 Controls the amount of emphasis (amplification) applied to the cutoff frequency.
 
-The Multimode Filter will never self oscillate unless band pass feedback is applied to the input. But with enough feedback and resonance applied, the oscillator will self oscillate at the cutoff frequency.
+The Multimode Filter will never self oscillate unless band pass feedback is applied to the input. But with enough feedback and resonance applied, the filter will self oscillate at the cutoff frequency.
 
 ### GAIN
 
@@ -61,8 +61,8 @@ Controls how much the input is attenuated or amplified before processing by the 
 The Gain knob ranges from 0 to 10. The Gain CV is scaled at 1 (100%) per volt.
 
 The small Gain VCA Polarity button controls whether the VCA is unipolar or bipolar
-- **Unipolar** ***(green - default)*** - The effective gain is clamped between 0V and 10V
-- **Bipolar** ***(orange)*** - The effective gain is clamped between -10V and 10V, enabling ring modulation
+- **Unipolar** ***(green - default)*** - The effective gain is clamped between 0 and 10
+- **Bipolar** ***(orange)*** - The effective gain is clamped between -10 and 10, enabling ring modulation
 
 Since all outputs are soft clipped at +/- 10V using tanh clipping, higher gains can be used to drive the output to saturation.
 

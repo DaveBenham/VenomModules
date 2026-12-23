@@ -45,7 +45,7 @@ struct REXCV : VenomModule {
 
     configLight(LEFT_LIGHT, "Left connection indicator");
     configSwitch<FixedSwitchQuantity>(DIR_PARAM, 0.f, 1.f, 0.f, "Parent direction",{"Left","Right"});
-    configLight(RIGHT_LIGHT, "Left connection indicator");
+    configLight(RIGHT_LIGHT, "Right connection indicator");
 
     configParam(RANGE1_PARAM, 1.f, 10.f, 1.f, "Range1", " V");
     configParam(OFFSET1_PARAM, -10.f, 10.f, 0.f, "Offset1", " V");
@@ -63,7 +63,7 @@ struct REXCV : VenomModule {
     for (int i=0; i<8; i++) {
       configOutput(CV1_OUTPUT+i, "CV1 "+nStr[i]);
       configOutput(CV2_OUTPUT+i, "CV2 "+nStr[i]);
-      configOutput(CV3_OUTPUT+i, "CV2 "+nStr[i]);
+      configOutput(CV3_OUTPUT+i, "CV3 "+nStr[i]);
     }
   }
 
