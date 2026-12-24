@@ -1,4 +1,4 @@
-This is the documentation for the Venom plugin [version 2.17.7](changelog.md) containing free modules for VCV Rack. This page documents features that are common to all Venom modules. The [Module List](#Module-List) at the end includes documentation links for each individual module in the plugin.
+This is the documentation for the Venom plugin [version 2.17.8](changelog.md) containing free modules for VCV Rack. This page documents features that are common to all Venom modules. The [Module List](#Module-List) at the end includes documentation links for each individual module in the plugin.
 
 All design, coding, initial testing, and documentation was done without any AI assistance. Starting with version 2.17.7 AI was used to discover some bugs and documentation errors scattered throughout the plugin. All fixes were applied manually after studying the AI reports.
 
