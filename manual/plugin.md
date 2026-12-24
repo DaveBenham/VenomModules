@@ -1,5 +1,7 @@
 This is the documentation for the Venom plugin [version 2.17.7](changelog.md) containing free modules for VCV Rack. This page documents features that are common to all Venom modules. The [Module List](#Module-List) at the end includes documentation links for each individual module in the plugin.
 
+All design, coding, initial testing, and documentation was done without any AI assistance. Starting with version 2.17.7 AI was used to discover some bugs and documentation errors scattered throughout the plugin. All fixes were applied manually after studying the AI reports.
+
 [Color Coded Ports](#Color-Coded-Ports)  
 [Themes](#Themes)  
 [Custom Names](#Custom-Names)  
@@ -90,6 +92,8 @@ Super thanks to Benjamin Dill for his open source Stoermelder PackOne plugin. I 
 Thanks to Paul Dempsey for his MenuTextField struct from the pachde1 plugin that allows text entry in a menu. In turn that was developed using code/ideas from the SubmarineFree plugin by David O'Rourke.
 
 Finally thanks to Ewan Hemingway. Through discussions and studying the Befaco Even VCO source code I was able to improve the sound quality of VCO Lab and VCO Unit by adding DPW alias suppression to supplement oversampling.
+
+Thanks to Don Cross and Rare Breeds for discovering a number of bugs and documentation errors scattered throughout the plugin via AI assistance. The reports they generated with AI enabled me to fix many issues as part of v2.17.7 and v2.17.8.
 
 ## Module List
 
