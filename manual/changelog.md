@@ -1,6 +1,6 @@
 # [Venom plugin](plugin.md) Changelog
 
-## 2.17.8 (2026-12-23)
+## 2.17.9 (2026-12-23)
 ### Bug Fixes
 - Fixed a significant number of documentation errors, inconsistencies, and misspellings that were discovered by an AI review of the code and documentation (Thanks Don Cross!)
 - AD/ASR - Fixed trigger lengths for Slow and Glacial speeds
