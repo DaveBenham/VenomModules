@@ -1,4 +1,4 @@
-Adds another CV channel to [Spread Merge](SpreadMerge.md).
+Adds another CV channel to [Spread Merge](SpreadMerge.md#manual).
 
 In order to work the expanders must be placed immediately to the right of a Spread Merge module in a contiguous chain. The LED in the upper left glows yellow when the expander is successfully paired with a Spread Merge.
 

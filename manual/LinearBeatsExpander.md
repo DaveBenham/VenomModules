@@ -1,4 +1,4 @@
-Add bypass and input/output mutes to [Linear Beats](LinearBeats.md).
+Add bypass and input/output mutes to [Linear Beats](LinearBeats.md#manual).
 
 The Linear Beats expander can be placed to the left or right of a Linear Beats module. Left expanders apply mutes to the inputs, so that muted channels never block lower precedence channels. Right expanders apply mutes to the outputs so that muted channels can still block lower precedence channels.
 

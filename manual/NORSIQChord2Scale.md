@@ -1,4 +1,4 @@
-Converts up to 14 channels of a polyphonic "chord" input into a set of CV outputs that define a scale for the [Non-Octave-Repeating Scale Intervallic Quantizer](NORS_IQ.md).
+Converts up to 14 channels of a polyphonic "chord" input into a set of CV outputs that define a scale for the [Non-Octave-Repeating Scale Intervallic Quantizer](NORS_IQ.md#manual).
 
 ### General Operation
 Polyphonic V/Oct channels at the CHORD input are sorted, and the lowest note defines the scale root, the number of channels determines the scale length, and the intervals between the sorted notes define the intervals for the NORSIQ. The computation of the defining scale CV may be continuous, or it may be held constant until a trigger is received.

@@ -1,4 +1,4 @@
-Adds an additional Rungler CV output to the [Benjolin Oscillator](BenjolinOsc.md). It works as a configurable digital to analog converter.
+Adds an additional Rungler CV output to the [Benjolin Oscillator](BenjolinOsc.md#manual). It works as a configurable digital to analog converter.
 
 Any number of Volts expanders may be used. All expanders must be placed to the right of the Benjolin Oscillator in a contiguous chain. The upper left LED glows yellow when the expander is successfully connected to a base module.
 

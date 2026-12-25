@@ -1,6 +1,6 @@
-Clone Merge clones up to 8 monophonic inputs and merges the resultant channels into a single polyphonic output. It is especially useful with [Recurse](Recurse.md) when using polyphonic inputs. Clone Merge provides a convenient way to replicate CV inputs to match the recursion count.
+Clone Merge clones up to 8 monophonic inputs and merges the resultant channels into a single polyphonic output. It is especially useful with [Recurse](Recurse.md#manual) when using polyphonic inputs. Clone Merge provides a convenient way to replicate CV inputs to match the recursion count.
 
-Up to four auxilliary poly inputs may also be cloned via the [Auxilliary Clone Expander](AuxClone.md).
+Up to four auxilliary poly inputs may also be cloned via the [Auxilliary Clone Expander](AuxClone.md#manual).
 
 ### CLONE knob
 Selects the number of times to clone or replicate each input. Possible values range from 1 to 16.

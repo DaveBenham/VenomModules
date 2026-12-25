@@ -1,4 +1,4 @@
-Adds additional Rungler gate outputs to the [Benjolin Oscillator](BenjolinOsc.md).
+Adds additional Rungler gate outputs to the [Benjolin Oscillator](BenjolinOsc.md#manual).
 
 Any number of Gates expanders may be used. All expanders must be placed to the right of the Benjolin Oscillator in a contiguous chain. The upper left LED glows yellow when the expander is successfully connected to a base module.
 

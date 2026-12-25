@@ -1,6 +1,6 @@
 Eight inputs in three dimensional space are cross faded to a single output. The inputs are placed at the vertices of a virtual cube. X, Y, and Z controls independently cross fade between inputs on opposite faces of the cube. Each fader functions linearly in amplitude, ranging from 0% to 100%. The orthogonal faders are multiplicative, such that when all three controls are at an extreme, then 100% of the output comes from a single input. When all three controls are at 50% then each input contributes 12.5% to the output. A final Level control can further attenuate the final output.
 
-Omri Cohen has produced an introductory video for Cross Fade 3D as well as [Pan 3D](Pan3D.md):
+Omri Cohen has produced an introductory video for Cross Fade 3D as well as [Pan 3D](Pan3D.md#manual):
 
 https://www.youtube.com/watch?v=-kM_sOxuURI
 
@@ -34,7 +34,7 @@ Each dimension has a bipolar CV input and dedicated attenuator. The CV is scaled
 
 A module context menu option is available to scale the CV at +/- 200% instead of +/- 100%. This enables a simple bipolar +/- 5V sine or triangle modulator to transition to one extreme and hold, before transitioning in the other direction and holding.
 
-If you prefer to work with spherical coordinates, then the [Sphere To XYZ module](SphereToXYZ.md) is available to convert r, theta, phi spherical coordinates into X, Y, Z cartesian coordinates. 
+If you prefer to work with spherical coordinates, then the [Sphere To XYZ module](SphereToXYZ.md#manual) is available to convert r, theta, phi spherical coordinates into X, Y, Z cartesian coordinates. 
 
 ### MONO OUTPUT button
 By default, polyphonic channels are preserved at the output. If the Mono Output button is enabled, then polyphonic output channels are summed to a monophonic output signal.

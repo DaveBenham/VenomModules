@@ -1,4 +1,4 @@
-Adds three channels of stepped CV output for each division of the parent [Rhythm Explorer](RhythmExplorer.md). All three channels for a division are updated each time the division fires, and the randomly generated CV repeats in a pattern the same way as the Rhythm Explorer division gates. The Rhythm Explorer module supports one expander on either side, so each division can have as many as 6 channels of CV.
+Adds three channels of stepped CV output for each division of the parent [Rhythm Explorer](RhythmExplorer.md#manual). All three channels for a division are updated each time the division fires, and the randomly generated CV repeats in a pattern the same way as the Rhythm Explorer division gates. The Rhythm Explorer module supports one expander on either side, so each division can have as many as 6 channels of CV.
 
 ### Unlabeled direction button
 Determines which direction the expander looks for the parent Rhythm Explorer

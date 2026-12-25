@@ -59,7 +59,7 @@ Every time the Bypass changes state, the relevant remote modules at the end of e
 A neighbor chain always terminates at any one of the following
 - A gap in the chain
 - A Bypass module. The Bypass is not part of the chain.
-- A Venom [Blocker](Blocker.md). The Blocker is not part of the chain.
+- A Venom [Blocker](Blocker.md#manual). The Blocker is not part of the chain.
 
 ### Standard Venom Context Menus
 [Venom Themes](plugin.md#Themes), [Custom Names](plugin.md#Custom-Names), and [Parameter Locks and Custom Defaults](plugin.md#Parameter-Locks-and-Custom-Defaults) are available via standard Venom context menus.

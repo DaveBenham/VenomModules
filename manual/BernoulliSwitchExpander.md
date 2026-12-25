@@ -1,4 +1,4 @@
-Adds CV inputs with attenuverters for all of the [Bernoulli Switch](BernoulliSwitch.md) parameters, all of which can be driven at audio rates.
+Adds CV inputs with attenuverters for all of the [Bernoulli Switch](BernoulliSwitch.md#manual) parameters, all of which can be driven at audio rates.
 
 The expander must be placed to the right of the Bernoulli Switch. The LED near the top glows yellow when a successful connection is made.
 

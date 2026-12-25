@@ -1,4 +1,4 @@
-A smaller version of [VCO Lab](Oscillator.md) with only one waveform output at a time, without any mixing.
+A smaller version of [VCO Lab](Oscillator.md#manual) with only one waveform output at a time, without any mixing.
 
 A Wave switch is added to select between Sine, Triangle, Square, and Saw.
 

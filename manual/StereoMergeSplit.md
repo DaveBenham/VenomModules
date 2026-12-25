@@ -1,6 +1,6 @@
 Compact and versatile polyphonic merge and split utility for stereo signals.
 
-Stereo Merge Split is a simplified version of [Merge Split](MergeSplit.md) that is optimized for ease of use. It enables polyphonic modules without built in stereo support to be used with stereo signals.
+Stereo Merge Split is a simplified version of [Merge Split](MergeSplit.md#manual) that is optimized for ease of use. It enables polyphonic modules without built in stereo support to be used with stereo signals.
 
 ### Top Merge section
 The top section merges monophonic or polyphonic Left and Right inputs into a single Stereo polyphonic output. The left and right inputs can each have up to 8 channels of polyphony, yielding up to 16 channels in the output.

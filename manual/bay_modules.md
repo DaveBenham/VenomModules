@@ -1,4 +1,4 @@
-[Bay Input](BayInput.md), [Bay Norm](BayNorm.md), and [Bay Output](BayOutput.md) are polyphonic transmitter and receiver modules that communicate with each other without using patch cables. The modules provide for user defined labels to make clean, self documenting patch bays. They are a great companion for the MindMeld PatchMaster user interface modules.
+[Bay Input](BayInput.md#manual), [Bay Norm](BayNorm.md#manual), and [Bay Output](BayOutput.md#manual) are polyphonic transmitter and receiver modules that communicate with each other without using patch cables. The modules provide for user defined labels to make clean, self documenting patch bays. They are a great companion for the MindMeld PatchMaster user interface modules.
 
 None of the Bay modules are particularly useful on their own - Each Bay Input should be paired with at least one Bay Output and/or Bay Norm. Each input on a Bay Input is transmitted to the corresponding output on the Bay Output or Bay Norm. Each Bay Norm output has a corresponding Normal input that is used when the source Bay Input is not patched.
 

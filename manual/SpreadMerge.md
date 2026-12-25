@@ -1,6 +1,6 @@
 Spread each monophonic gate/CV pair across multiple polyphonic channels and merge all into one polyphonic output for the gates and another polyphonic output for the CV. The goal is to give time for envelope release stages to complete before the envelope gets retriggered by the next gate.
 
-There is an "Add CV Expander" context menu option to add one or more [Spread Merge Expander](SpreadMergeExpander.md)s to the right. There is no limit to the number of expanders that can be added.
+There is an "Add CV Expander" context menu option to add one or more [Spread Merge Expander](SpreadMergeExpander.md#manual)s to the right. There is no limit to the number of expanders that can be added.
 
 ### SPREAD COUNT square button
 Specifies the number of poly channels to allocate for each input. The Spread Count times the number of patched Gate inputs must not exceed 16, otherwise the LED below the button glows red indicating an error. An unpatched Gate input is considered to be patched with a constant 0V if a subsequent (lower) Gate input is patched.

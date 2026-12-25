@@ -8,9 +8,9 @@ Both Send outputs and Return inputs support polyphonic cables.
 
 The Mute button sets the Send output(s) to constant 0V when lit.
 
-Both Left and Right Send and Return inputs and outputs are used when the main Mix module is stereo ([Mix 4 Stereo](Mix4Stereo.md), or [VCA Mix 4 Stereo](VCAMix4Stereo.md)).
+Both Left and Right Send and Return inputs and outputs are used when the main Mix module is stereo ([Mix 4 Stereo](Mix4Stereo.md#manual), or [VCA Mix 4 Stereo](VCAMix4Stereo.md#manual)).
 
-If the main Mix module is not stereo ([Mix 4](Mix4.md), or [VCA Mix 4](VCAMix4.md)), then the Right Send output is constant monophonic 0V, and any right Return is ignored.
+If the main Mix module is not stereo ([Mix 4](Mix4.md#manual), or [VCA Mix 4](VCAMix4.md#manual)), then the Right Send output is constant monophonic 0V, and any right Return is ignored.
 
 The position of the Send module in a chain of Mix expanders is important. Expanders to the left of the Send expander affect the Send output. Expanders to the right of the Send expander do not affect the Send output.
 

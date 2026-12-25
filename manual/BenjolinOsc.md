@@ -120,7 +120,7 @@ This output is also bipolar varying between +/-5V. It is a stepped voltage signa
 The original release of the Benjolin Oscillator had CV1, CV2, and Clock normalled values that were 20% of what they should have been. This bug has been fixed, but just in case there are existing patches that depended on the original normalled values, there is a module context menu option "Original release normalled values" that uses the old values when enabled. Patches with the Benjolin Oscillator that were created using the original release will default to having this option enabled.
 
 ### Benjolin Expanders
-There are context menu options to add [Benjolin Volts Expander](BenjolinVoltsExpander.md) and/or [Benjolin Gates Expander](BenjolinGatesExpander.md) modules that give the user direct access to the underlying Rungler shift register.
+There are context menu options to add [Benjolin Volts Expander](BenjolinVoltsExpander.md#manual) and/or [Benjolin Gates Expander](BenjolinGatesExpander.md#manual) modules that give the user direct access to the underlying Rungler shift register.
 
 ### Patching a Complete Benjolin
 A minimal complete Benjolin can be patched simply by pairing the Benjolin Oscillator with a resonant filter with good ping characteristics. The Venom Multimode Filter works extremely well. Simply patch the PWM output to the filter input, and the Rungler output to the filter cutoff input.

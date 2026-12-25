@@ -45,7 +45,7 @@ Bernoulli Switch is fully polyphonic. There are two modes available from the con
 A small LED between the INPUT ports glows yellow when polyphony detection is configured for "All inputs". The LED is off (black) when configured for "TRIG and PROB only".
 
 ### Expander module
-The module context menu includes an option to add the [Bernoulli Switch Expander](BernoulliSwitchExpander.md) which adds additional CV inputs with attenuverters.
+The module context menu includes an option to add the [Bernoulli Switch Expander](BernoulliSwitchExpander.md#manual) which adds additional CV inputs with attenuverters.
 
 ### Active Route Monitoring
 A pair of yellow lights indicate the current routing configuration. A yellow light glowing to the left of the PROB knob indicates a no-swap configuration. A glowing yellow light to the right indicates a swap configuration.

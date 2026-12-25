@@ -1,4 +1,4 @@
-Mix Fade 2 is identical to [Mix Fade](MixFade.md) except it gives independent control over the fade rise and fall times.
+Mix Fade 2 is identical to [Mix Fade](MixFade.md#manual) except it gives independent control over the fade rise and fall times.
 
 Each Time control from Fade is replaced by a pair of Rise and Fall controls on Fade 2.
 

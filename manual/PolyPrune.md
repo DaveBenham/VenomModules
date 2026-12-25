@@ -60,7 +60,7 @@ The final result after performing stage 2 and any sorting.
 There are many ways in which the Poly Prune can be used. Here are just a few examples.
 
 #### Manually select which channels to preserve, after they have been sorted
-Use a Venom [Poly Mute](PolyMute.md) to create high gates for each channel you want to preserve. Send the poly input into the Poly Mute IN 1 so you can see which channels are available, and set any channels you want pruned to red, and any channels you want preserved to white. The Out 2 output will have a high gate for each channel you want preserved. Feed the Out 2 output to the Poly Prune Select Gates input.
+Use a Venom [Poly Mute](PolyMute.md#manual) to create high gates for each channel you want to preserve. Send the poly input into the Poly Mute IN 1 so you can see which channels are available, and set any channels you want pruned to red, and any channels you want preserved to white. The Out 2 output will have a high gate for each channel you want preserved. Feed the Out 2 output to the Poly Prune Select Gates input.
 
 Set the Start to 1 and the Count to 0 (All)
 
@@ -80,7 +80,7 @@ Set the Sort to In Ascending or Sel Ascending.
 Assuming there are at least two channels of input, the result will have two channels, the first containing the minimum, and the second containing the maximum.
 
 #### Select all channels between 1V and 3V.
-Use Venom [WinComp](WinComp.md) to create high gates for the channels that meet the criteria.
+Use Venom [WinComp](WinComp.md#manual) to create high gates for the channels that meet the criteria.
 - Patch the poly input into the WinComp A input with 0 Offset
 - Set the B offset to 2V
 - Set the TOL offset to 1V
@@ -88,7 +88,7 @@ Use Venom [WinComp](WinComp.md) to create high gates for the channels that meet 
 
 Set the Poly Prune Start to 1 and the Count to 0 (All)
 
-Patch the original poly input to a Venom [Thru](Thru.md) (or any other module) to create a 1 sample delay so the signal remains in sync with the WinComp gates. Patch the delayed signal to the Poly Prune IN input.
+Patch the original poly input to a Venom [Thru](Thru.md#manual) (or any other module) to create a 1 sample delay so the signal remains in sync with the WinComp gates. Patch the delayed signal to the Poly Prune IN input.
 
 If you want the output channels to be sorted, use either the SEL or OUT sorting options.
 

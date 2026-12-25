@@ -1,4 +1,4 @@
-Recurse Stereo is identical to [Recurse](Recurse.md) except the Input/Return inputs and Output/Send outputs are doubled to support left and right channels of a stereo pair.
+Recurse Stereo is identical to [Recurse](Recurse.md#manual) except the Input/Return inputs and Output/Send outputs are doubled to support left and right channels of a stereo pair.
 
 The number of input polyphonic channels is strictly controlled by the Left Input. Any extra channels in the Right Input are ignored.
 

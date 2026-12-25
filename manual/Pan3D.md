@@ -1,6 +1,6 @@
 A single input is panned across eight outputs in three dimensional space. The output ports are placed at the vertices of a virtual cube. X, Y, and Z panner controls indepently pan the input between outputs on opposite faces of the cube. The panners function linearly in amplitude, ranging from 0% to 100%. The three orthogonal panners are multiplicative. When all three controls are at an extreme, 100% of the input is panned to a single output. When all three controls are at 50%, then each output receives 12.5% of the input. A final Level control can further attenuate the final outputs.
 
-Omri Cohen has produced an introductory video for Pan 3D as well as [Cross Fade 3D](CrossFade3D.md):
+Omri Cohen has produced an introductory video for Pan 3D as well as [Cross Fade 3D](CrossFade3D.md#manual):
 
 https://www.youtube.com/watch?v=-kM_sOxuURI
 
@@ -21,7 +21,7 @@ Each dimension has a bipolar CV input and dedicated attenuator. The CV is scaled
 
 A module context menu option is available to scale the CV at +/- 200% instead of +/- 100%. This enables a simple bipolar +/- 5V sine or triangle modulator to transition to one extreme and hold, before transitioning in the other direction.
 
-If you prefer to work with spherical coordinates, then the [Sphere To XYZ module](SphereToXYZ.md) is available to convert r, theta, phi spherical coordinates into X, Y, Z cartesian coordinates. 
+If you prefer to work with spherical coordinates, then the [Sphere To XYZ module](SphereToXYZ.md#manual) is available to convert r, theta, phi spherical coordinates into X, Y, Z cartesian coordinates. 
 
 ### MONO OUTPUT button
 By default, polyphonic channels are preserved at the outputs. If the Mono Output button is enabled, then polyphonic output channels are summed to a monophonic output signal.

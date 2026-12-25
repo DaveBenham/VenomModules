@@ -1,11 +1,11 @@
-There are 7 expander modules that extend the functionality of the four Mix modules: [Mix 4](Mix4.md), [Mix 4 Stereo](Mix4Stereo.md), [VCA Mix 4](VCAMix4.md), and [VCA Mix 4 Stereo](VCAMix4Stereo.md).
-- [Mix Offset Expander](MixOffset.md)
-- [Mix Mute Expander](MixMute.md)
-- [Mix Solo Expander](MixSolo.md)
-- [Mix Fade Expander](MixFade.md)
-- [Mix Fade 2 Expander](MixFade2.md)
-- [Mix Pan Expander](MixPan.md)
-- [Mix Aux Send Expander](MixSend.md)
+There are 7 expander modules that extend the functionality of the four Mix modules: [Mix 4](Mix4.md#manual), [Mix 4 Stereo](Mix4Stereo.md#manual), [VCA Mix 4](VCAMix4.md#manual), and [VCA Mix 4 Stereo](VCAMix4Stereo.md#manual).
+- [Mix Offset Expander](MixOffset.md#manual)
+- [Mix Mute Expander](MixMute.md#manual)
+- [Mix Solo Expander](MixSolo.md#manual)
+- [Mix Fade Expander](MixFade.md#manual)
+- [Mix Fade 2 Expander](MixFade2.md#manual)
+- [Mix Pan Expander](MixPan.md#manual)
+- [Mix Aux Send Expander](MixSend.md#manual)
 
 Mix expanders must be placed to the right of the main mix module. Multiple expanders can be used for one mix module as long as they form a contiguous chain to the right. Each expander has an LED in the upper left that glows yellow if successfully connected to a mix module.
 
