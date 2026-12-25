@@ -1,4 +1,4 @@
-This expander module adds additional cloned poly input/output pairs to [Clone Merge](CloneMerge.md), [Poly Clone](PolyClone.md), or [Poly Unison](PolyUnison.md).
+This expander module adds additional cloned poly input/output pairs to [Clone Merge](CloneMerge.md#manual), [Poly Clone](PolyClone.md#manual), or [Poly Unison](PolyUnison.md#manual).
 
 The expander must be placed immediately to the right of a Clone Merge, Poly Merge, or Poly Unison. The yellow LED in the upper left indicates whether the expander has successfully connected to a parent module.
 
